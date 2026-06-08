@@ -1,0 +1,104 @@
+[project]
+name = "financial-qna-agent"
+version = "0.1.0"
+description = "A conversational agent for financial QnA over the ConvFinQA dataset"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "python-dotenv~=1.2.0",
+  "pandas~=3.0.0",
+  "pydantic~=2.13.0",
+  "pydantic-settings~=2.13.0",
+  "pydantic-ai~=1.81.0",
+  "chainlit~=2.11.0",
+  "langfuse~=4.2.0",
+]
+
+[dependency-groups]
+dev = [
+  "ruff~=0.15.0",
+  "mypy~=1.20.0",
+  "pytest~=9.0.0",
+  "pytest-asyncio~=1.3.0",
+  "pytest-cov~=7.1.0",
+  "matplotlib>=3.10.8",
+]
+
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src"]
+
+
+[tool.ruff]
+fix = true
+unsafe-fixes = false
+
+[tool.ruff.lint]
+select = [
+    "F",  # default Ruff rules
+    "E",  # pycodestyle Errors
+    "W",  # pycodestyle Warnings
+    "I",  # import sorting
+    "UP", # modern syntax updates
+    "B",  # flake8 common pitfalls & best practices
+    "Q",  # flake8 consistent quotes
+    "N",  # naming conventions,
+]
+
+ignore = [
+    "B008",
+    "D413",
+    "E501",
+    "W293",
+    "W291",
+    "PLR2004",
+    "D101",
+    "D400",
+
+]
+
+fixable = ["ALL"]
+
+extend-select = [
+    "PLR2004",
+    "D101",
+    "D102",
+    "D103",
+    "D201",
+    "D202",
+    "D215",
+    "T201",
+]
+
+# ignore docstrings for tests
+[tool.ruff.lint.per-file-ignores]
+"tests/**" = ["D101", "D102", "D103"]
+"exploration/**" = ["D101", "D102", "D103", "T201"]
+"eval/**" = ["T201"]
+"scripts/**" = ["D101", "D102", "D103", "T201"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+
+[tool.coverage.run]
+source = ["src"]
+omit = [
+    "src/app.py",
+    "src/core/logger.py",
+    "src/core/config.py",
+]
+
+[tool.mypy]
+disallow_any_generics = true
+disallow_untyped_defs = true
+disallow_untyped_globals = true
+ignore_missing_imports = true
+show_error_codes = true
+strict = false
+warn_return_any = true
+plugins = ['pydantic.mypy']
+packages = ["src"]

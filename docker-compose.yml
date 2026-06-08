@@ -1,0 +1,11 @@
+
+# Docker compose so if you add a database or something you can just
+# add it here and it will be available to the app service. For now its just the app.
+services:
+  app:
+    build: .
+    ports:
+      - "8000:8000"
+    env_file:
+      - path: .env
+        required: false

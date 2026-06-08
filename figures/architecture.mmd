@@ -1,0 +1,94 @@
+graph TB
+    subgraph "Entry Points"
+        SL["start_local.sh<br/><i>uv run chainlit run src/app.py</i>"]
+        DC["Dockerfile / docker-compose<br/><i>port 8000</i>"]
+    end
+
+    subgraph "Frontend Layer"
+        APP["src/app.py<br/><b>Chainlit Frontend</b>"]
+        APP -->|on_chat_start| INIT["Init ConvFinQAAgent<br/>+ DataLoader<br/>+ RateLimiter<br/>+ guardrail_response"]
+        APP -->|on_message| STREAM["chat_stream_with_tools()"]
+        APP -->|on_settings_update| LOAD["load_record()"]
+    end
+
+    SL --> APP
+    DC --> APP
+
+    subgraph "Agent Layer"
+        AGENT["<b>ConvFinQAAgent</b><br/>src/agent/agent.py"]
+        PAI["pydantic-ai Agent<br/><i>global singleton</i>"]
+
+        AGENT -->|"chat() / achat()"| PAI
+        AGENT -->|"chat_stream()"| PAI
+        AGENT -->|"chat_stream_with_tools()"| PAI
+
+        AGENT --- HIST["Message History<br/><i>list[ModelMessage]</i>"]
+        AGENT --- DEPS["AgentDeps<br/><i>loader + current_record_id</i>"]
+    end
+
+    APP --> AGENT
+
+    subgraph "Hooks Pipeline"
+        PRE["Pre-Hooks<br/><i>message → message</i>"]
+        POST["Post-Hooks<br/><i>message, response → response</i>"]
+        RL["RateLimiter<br/><i>sliding window, thread-safe</i>"]
+        GR["guardrail_response<br/><i>detect empty/filtered output</i>"]
+        PRE --- RL
+        POST --- GR
+    end
+
+    AGENT -->|before LLM call| PRE
+    AGENT -->|after LLM call| POST
+
+    subgraph "Prompt Engineering"
+        PB["<b>PromptBuilder</b><br/>src/agent/prompts.py"]
+        PB --- ROLE["BASE_ROLE<br/><i>financial analyst</i>"]
+        PB --- RULES["CORE_RULES<br/><i>8 rules: calculator, single-answer,<br/>units, comparisons, etc.</i>"]
+        PB --- FEW["FEW_SHOT_GUIDE<br/><i>3 worked examples<br/>8 question categories</i>"]
+        PB --- STYLE["CONCISE / VERBOSE<br/>style directives"]
+
+        SYS_DYN["@agent.system_prompt<br/>add_document_context()"]
+    end
+
+    PAI -->|system_prompt| PB
+    PAI -->|dynamic prompt| SYS_DYN
+    SYS_DYN -->|format_prompt| DL
+
+    subgraph "Tools"
+        T_CALC["_calculator<br/><i>@agent.tool_plain</i>"]
+        T_LOAD["_load_document<br/><i>@agent.tool</i>"]
+        SAFE["safe_eval()<br/><i>AST parser: +−×÷^<br/>abs, round, min, max</i>"]
+        T_CALC --> SAFE
+        T_LOAD --> DL
+    end
+
+    PAI -->|tool calls| T_CALC
+    PAI -->|tool calls| T_LOAD
+
+    subgraph "Configuration"
+        CFG["<b>Settings</b><br/>src/core/config.py<br/><i>Pydantic BaseSettings</i>"]
+        CFG --- ENV[".env file"]
+        CFG -->|get_model| MODEL["Model Factory<br/><i>Azure / OpenAI / Anthropic<br/>Responses API / Chat API</i>"]
+        CFG -->|get_model_settings| MS["ModelSettings<br/><i>temp, max_tokens, top_p,<br/>seed, penalties, timeout</i>"]
+        LOG["Logger<br/>src/core/logger.py"]
+    end
+
+    PAI --- MODEL
+    PAI --- MS
+
+    subgraph "Data Layer"
+        DL["<b>DataLoader</b><br/>src/data/loader.py"]
+        DL -->|loads| DS["data/convfinqa_dataset.json"]
+        DL -->|loads| CAT["data/question_categories.csv"]
+        DL --- FMT["format_table → Markdown<br/>format_prompt → XML"]
+        DL --- GOLD["get_gold_answers<br/><i>Q&A pairs + programs</i>"]
+        DL --- SPLIT["Split/Category indexing"]
+    end
+
+    subgraph "External Services"
+        LLM["LLM Provider<br/><i>OpenAI / Azure / Anthropic / Ollama</i>"]
+        LF["Langfuse<br/><i>tracing, optional</i>"]
+    end
+
+    PAI -->|API calls| LLM
+    PAI -.->|instrument=True| LF

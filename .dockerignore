@@ -1,0 +1,16 @@
+.env
+.env.*
+.venv
+__pycache__
+.git
+.github
+.mypy_cache
+.ruff_cache
+.pytest_cache
+exploration
+figures
+*.png
+*.md
+!chainlit.md
+!README.md
+tests

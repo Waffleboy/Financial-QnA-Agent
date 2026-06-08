@@ -1,0 +1,2872 @@
+{
+  "execution_accuracy": 0.7854545454545454,
+  "conversation_accuracy": 0.6388888888888888,
+  "total_questions": 275,
+  "total_records": 72,
+  "correct_questions": 216,
+  "extraction_failures": 12,
+  "error_cascade_rate": 0.6,
+  "avg_first_error_turn": 0.9615384615384616,
+  "by_question_type": {
+    "addition": {
+      "accuracy": 1.0,
+      "count": 32
+    },
+    "difference": {
+      "accuracy": 0.6363636363636364,
+      "count": 44
+    },
+    "division": {
+      "accuracy": 0.8,
+      "count": 20
+    },
+    "multi_op": {
+      "accuracy": 0.8536585365853658,
+      "count": 41
+    },
+    "pure_lookup": {
+      "accuracy": 0.7840909090909091,
+      "count": 88
+    },
+    "comparison": {
+      "accuracy": 0.75,
+      "count": 4
+    },
+    "percentage/ratio": {
+      "accuracy": 0.6666666666666666,
+      "count": 30
+    },
+    "multiplication": {
+      "accuracy": 0.8125,
+      "count": 16
+    }
+  },
+  "by_turn_index": {
+    "0": {
+      "accuracy": 0.8055555555555556,
+      "count": 72
+    },
+    "1": {
+      "accuracy": 0.8333333333333334,
+      "count": 72
+    },
+    "2": {
+      "accuracy": 0.7358490566037735,
+      "count": 53
+    },
+    "3": {
+      "accuracy": 0.8095238095238095,
+      "count": 42
+    },
+    "4": {
+      "accuracy": 0.6153846153846154,
+      "count": 26
+    },
+    "5": {
+      "accuracy": 1.0,
+      "count": 8
+    },
+    "6": {
+      "accuracy": 0.5,
+      "count": 2
+    }
+  },
+  "error_rate_by_turn": {
+    "0": 0.19444444444444445,
+    "1": 0.16666666666666666,
+    "2": 0.2641509433962264,
+    "3": 0.19047619047619047,
+    "4": 0.38461538461538464,
+    "5": 0.0,
+    "6": 0.5
+  },
+  "survival_rate_by_turn": {
+    "0": {
+      "survival": 0.8055555555555556,
+      "dropped": 0.19444444444444445,
+      "at_risk": 72
+    },
+    "1": {
+      "survival": 0.7638888888888888,
+      "dropped": 0.041666666666666664,
+      "at_risk": 72
+    },
+    "2": {
+      "survival": 0.6792452830188679,
+      "dropped": 0.1320754716981132,
+      "at_risk": 53
+    },
+    "3": {
+      "survival": 0.6428571428571429,
+      "dropped": 0.0,
+      "at_risk": 42
+    },
+    "4": {
+      "survival": 0.46153846153846156,
+      "dropped": 0.07692307692307693,
+      "at_risk": 26
+    },
+    "5": {
+      "survival": 0.625,
+      "dropped": 0.0,
+      "at_risk": 8
+    },
+    "6": {
+      "survival": 0.5,
+      "dropped": 0.0,
+      "at_risk": 2
+    }
+  },
+  "turn_results": [
+    {
+      "record_id": "Double_MRO/2017/page_111.pdf",
+      "turn_index": 0,
+      "question": "what was the impact in mmboe resulting from an increase in drilling programs in the us resource plays and an increase in discontinued operations due to technical reevaluation and lower royalty percentages related to lower realized prices?",
+      "gold_answer": 172.0,
+      "predicted_answer": 172.0,
+      "is_correct": true,
+      "question_type": "addition",
+      "raw_response": "172"
+    },
+    {
+      "record_id": "Double_MRO/2017/page_111.pdf",
+      "turn_index": 1,
+      "question": "what was the purchases of reserves in place in 2016?",
+      "gold_answer": -13.0,
+      "predicted_answer": 34.0,
+      "is_correct": false,
+      "question_type": "difference",
+      "raw_response": "34"
+    },
+    {
+      "record_id": "Double_C/2010/page_223.pdf",
+      "turn_index": 0,
+      "question": "in the year of 2010, what percentage did the net allowance represent in relation to the carrying amount of the company 2019s purchased distressed loan portfolio?",
+      "gold_answer": 0.19643,
+      "predicted_answer": 0.196,
+      "is_correct": true,
+      "question_type": "division",
+      "raw_response": "19.6%"
+    },
+    {
+      "record_id": "Double_C/2010/page_223.pdf",
+      "turn_index": 1,
+      "question": "and what was the combined total of this net allowance and the carrying amount?",
+      "gold_answer": 469.0,
+      "predicted_answer": 469.0,
+      "is_correct": true,
+      "question_type": "addition",
+      "raw_response": "469"
+    },
+    {
+      "record_id": "Double_C/2010/page_223.pdf",
+      "turn_index": 2,
+      "question": "what percentage did this total represent in relation to the carrying amount?",
+      "gold_answer": 0.16418,
+      "predicted_answer": 1.196,
+      "is_correct": false,
+      "question_type": "multi_op",
+      "raw_response": "119.6%"
+    },
+    {
+      "record_id": "Single_BLK/2014/page_119.pdf-4",
+      "turn_index": 0,
+      "question": "what was the amount of notes maturing in june 2022?",
+      "gold_answer": 750.0,
+      "predicted_answer": 750.0,
+      "is_correct": true,
+      "question_type": "pure_lookup",
+      "raw_response": "750"
+    },
+    {
+      "record_id": "Single_BLK/2014/page_119.pdf-4",
+      "turn_index": 1,
+      "question": "and the maturity amount due in 2017?",
+      "gold_answer": 700.0,
+      "predicted_answer": 700.0,
+      "is_correct": true,
+      "question_type": "pure_lookup",
+      "raw_response": "700"
+    },
+    {
+      "record_id": "Single_BLK/2014/page_119.pdf-4",
+      "turn_index": 2,
+      "question": "combined, what is the total of these two values?",
+      "gold_answer": 1450.0,
+      "predicted_answer": 1450.0,
+      "is_correct": true,
+      "question_type": "addition",
+      "raw_response": "1450"
+    },
+    {
+      "record_id": "Single_BLK/2014/page_119.pdf-4",
+      "turn_index": 3,
+      "question": "and the total long-term borrowings?",
+      "gold_answer": 4950.0,
+      "predicted_answer": 4950.0,
+      "is_correct": true,
+      "question_type": "pure_lookup",
+      "raw_response": "4950"
+    },
+    {
+      "record_id": "Single_BLK/2014/page_119.pdf-4",
+      "turn_index": 4,
+      "question": "and the total portion due in the next 36 months?",
+      "gold_answer": 0.29293,
+      "predicted_answer": 2450.0,
+      "is_correct": false,
+      "question_type": "multi_op",
+      "raw_response": "2450"
+    },
+    {
+      "record_id": "Single_BDX/2018/page_82.pdf-3",
+      "turn_index": 0,
+      "question": "what was the interest cost for 2018?",
+      "gold_answer": 90.0,
+      "predicted_answer": 90.0,
+      "is_correct": true,
+      "question_type": "pure_lookup",
+      "raw_response": "90"
+    },
+    {
+      "record_id": "Single_BDX/2018/page_82.pdf-3",
+      "turn_index": 1,
+      "question": "and in 2017?",
+      "gold_answer": 61.0,
+      "predicted_answer": 61.0,
+      "is_correct": true,
+      "question_type": "pure_lookup",
+      "raw_response": "61"
+    },
+    {
+      "record_id": "Single_BDX/2018/page_82.pdf-3",
+      "turn_index": 2,
+      "question": "combined, what was the total cost for the two years?",
+      "gold_answer": 151.0,
+      "predicted_answer": 151.0,
+      "is_correct": true,
+      "question_type": "addition",
+      "raw_response": "151"
+    },
+    {
+      "record_id": "Single_BDX/2018/page_82.pdf-3",
+      "turn_index": 3,
+      "question": "and in 2016?",
+      "gold_answer": 72.0,
+      "predicted_answer": 72.0,
+      "is_correct": true,
+      "question_type": "pure_lookup",
+      "raw_response": "72"
+    },
+    {
+      "record_id": "Single_BDX/2018/page_82.pdf-3",
+      "turn_index": 4,
+      "question": "so what was the total for the three years?",
+      "gold_answer": 223.0,
+      "predicted_answer": 223.0,
+      "is_correct": true,
+      "question_type": "addition",
+      "raw_response": "223"
+    },
+    {
+      "record_id": "Single_BDX/2018/page_82.pdf-3",
+      "turn_index": 5,
+      "question": "and what was the average during this period?",
+      "gold_answer": 74.33333,
+      "predicted_answer": 74.3,
+      "is_correct": true,
+      "question_type": "multi_op",
+      "raw_response": "74.3"
+    },
+    {
+      "record_id": "Single_APD/2016/page_96.pdf-1",
+      "turn_index": 0,
+      "question": "what was the total cash paid for interest in the years of 2015 and 2016, combined?",
+      "gold_answer": 218.6,
+      "predicted_answer": 218.6,
+      "is_correct": true,
+      "question_type": "addition",
+      "raw_response": "218.6"
+    },
+    {
+      "record_id": "Single_APD/2016/page_96.pdf-1",
+      "turn_index": 1,
+      "question": "including the year of 2014, what then becomes this total?",
+      "gold_answer": 351.0,
+      "predicted_answer": 351.0,
+      "is_correct": true,
+      "question_type": "addition",
+      "raw_response": "351.0"
+    },
+    {
+      "record_id": "Single_APD/2016/page_96.pdf-1",
+      "turn_index": 2,
+      "question": "and what was the average cash paid for interest between those three years?",
+      "gold_answer": 117.0,
+      "predicted_answer": 117.0,
+      "is_correct": true,
+      "question_type": "multi_op",
+      "raw_response": "117.0"
+    },
+    {
+      "record_id": "Double_PNC/2013/page_62.pdf",
+      "turn_index": 0,
+      "question": "between the years of 2012 and 2013, what was the change in the total of residential mortgages, in millions?",
+      "gold_answer": -864.0,
+      "predicted_answer": -864.0,
+      "is_correct": true,
+      "question_type": "difference",
+      "raw_response": "-864"
+    },
+    {
+      "record_id": "Double_PNC/2013/page_62.pdf",
+      "turn_index": 1,
+      "question": "and what was the combined total of those mortgages in the two years, also in millions?",
+      "gold_answer": 3576.0,
+      "predicted_answer": 3576.0,
+      "is_correct": true,
+      "question_type": "addition",
+      "raw_response": "3576"
+    },
+    {
+      "record_id": "Double_MRO/2015/page_18.pdf",
+      "turn_index": 0,
+      "question": "what was the total african and us net undeveloped acres expiring in 2016?",
+      "gold_answer": 257.0,
+      "predicted_answer": 257.0,
+      "is_correct": true,
+      "question_type": "addition",
+      "raw_response": "257"
+    },
+    {
+      "record_id": "Double_MRO/2015/page_18.pdf",
+      "turn_index": 1,
+      "question": "what percentage of undeveloped acres were in the us in 2018?",
+      "gold_answer": 0.12574,
+      "predicted_answer": 0.126,
+      "is_correct": true,
+      "question_type": "division",
+      "raw_response": "12.6%"
+    },
+    {
+      "record_id": "Single_ETR/2013/page_118.pdf-2",
+      "turn_index": 0,
+      "question": "what is the amount of long-term debt due in 2014, in thousands?",
+      "gold_answer": 385373.0,
+      "predicted_answer": 385373.0,
+      "is_correct": true,
+      "question_type": "pure_lookup",
+      "raw_response": "385373"
+    },
+    {
+      "record_id": "Single_ETR/2013/page_118.pdf-2",
+      "turn_index": 1,
+      "question": "and what is it for 2015, also in thousands?",
+      "gold_answer": 1110566.0,
+      "predicted_answer": 1110566.0,
+      "is_correct": true,
+      "question_type": "pure_lookup",
+      "raw_response": "1110566"
+    },
+    {
+      "record_id": "Single_ETR/2013/page_118.pdf-2",
+      "turn_index": 2,
+      "question": "what is, then, in thousands, the total long-term debt due in those two years, combined?",
+      "gold_answer": 1495939.0,
+      "predicted_answer": 1495939.0,
+      "is_correct": true,
+      "question_type": "addition",
+      "raw_response": "1495939"
+    },
+    {
+      "record_id": "Single_ETR/2013/page_118.pdf-2",
+      "turn_index": 3,
+      "question": "including the debt due in 2016, what then becomes this total?",
+      "gold_answer": 1766791.0,
+      "predicted_answer": 1766791.0,
+      "is_correct": true,
+      "question_type": "addition",
+      "raw_response": "1766791"
+    },
+    {
+      "record_id": "Single_ETR/2013/page_118.pdf-2",
+      "turn_index": 4,
+      "question": "and how much is that in millions?",
+      "gold_answer": 1766.791,
+      "predicted_answer": 1766.791,
+      "is_correct": true,
+      "question_type": "multi_op",
+      "raw_response": "1766.791"
+    },
+    {
+      "record_id": "Single_GPN/2009/page_70.pdf-3",
+      "turn_index": 0,
+      "question": "what is the sum of goodwill and customer related intangible assets?",
+      "gold_answer": 17627.0,
+      "predicted_answer": 17627.0,
+      "is_correct": true,
+      "question_type": "addition",
+      "raw_response": "17627"
+    },
+    {
+      "record_id": "Single_GPN/2009/page_70.pdf-3",
+      "turn_index": 1,
+      "question": "what is the sum including contract based intangible assets?",
+      "gold_answer": 18658.0,
+      "predicted_answer": 18658.0,
+      "is_correct": true,
+      "question_type": "addition",
+      "raw_response": "18658"
+    },
+    {
+      "record_id": "Single_GPN/2009/page_70.pdf-3",
+      "turn_index": 2,
+      "question": "what is the value of total assets acquired?",
+      "gold_answer": 19427.0,
+      "predicted_answer": 19427.0,
+      "is_correct": true,
+      "question_type": "pure_lookup",
+      "raw_response": "19427"
+    },
+    {
+      "record_id": "Single_GPN/2009/page_70.pdf-3",
+      "turn_index": 3,
+      "question": "what is the total sum of intangible assets and goodwill divided by the total assets acquired?",
+      "gold_answer": 0.96042,
+      "predicted_answer": 0.96,
+      "is_correct": true,
+      "question_type": "multi_op",
+      "raw_response": "96.0%"
+    },
+    {
+      "record_id": "Single_K/2013/page_62.pdf-1",
+      "turn_index": 0,
+      "question": "what was the accrued value of tax related interest and penalties in 2011?",
+      "gold_answer": 16.0,
+      "predicted_answer": 16.0,
+      "is_correct": true,
+      "question_type": "pure_lookup",
+      "raw_response": "16"
+    },
+    {
+      "record_id": "Single_K/2013/page_62.pdf-1",
+      "turn_index": 1,
+      "question": "what was the value decrease during the year?",
+      "gold_answer": 3.0,
+      "predicted_answer": 3.0,
+      "is_correct": true,
+      "question_type": "pure_lookup",
+      "raw_response": "3"
+    },
+    {
+      "record_id": "Single_K/2013/page_62.pdf-1",
+      "turn_index": 2,
+      "question": "what is the sum?",
+      "gold_answer": 19.0,
+      "predicted_answer": 19.0,
+      "is_correct": true,
+      "question_type": "addition",
+      "raw_response": "19"
+    },
+    {
+      "record_id": "Single_K/2013/page_62.pdf-1",
+      "turn_index": 3,
+      "question": "what was the value decrease during the year?",
+      "gold_answer": 3.0,
+      "predicted_answer": 3.0,
+      "is_correct": true,
+      "question_type": "pure_lookup",
+      "raw_response": "3"
+    },
+    {
+      "record_id": "Single_K/2013/page_62.pdf-1",
+      "turn_index": 4,
+      "question": "what is the decreased value divided by the prior sum?",
+      "gold_answer": 0.15789,
+      "predicted_answer": 0.158,
+      "is_correct": true,
+      "question_type": "multi_op",
+      "raw_response": "15.8%"
+    },
+    {
+      "record_id": "Double_AES/2002/page_46.pdf",
+      "turn_index": 0,
+      "question": "what was the variance in the price of shares in the first quarter of 2002?",
+      "gold_answer": 13.73,
+      "predicted_answer": 13.73,
+      "is_correct": true,
+      "question_type": "difference",
+      "raw_response": "13.73"
+    },
+    {
+      "record_id": "Double_AES/2002/page_46.pdf",
+      "turn_index": 1,
+      "question": "and what was it in that same period in 2001?",
+      "gold_answer": 18.85,
+      "predicted_answer": 18.85,
+      "is_correct": true,
+      "question_type": "difference",
+      "raw_response": "18.85"
+    },
+    {
+      "record_id": "Double_AES/2002/page_46.pdf",
+      "turn_index": 2,
+      "question": "which variance, then, was greater?",
+      "gold_answer": "no",
+      "predicted_answer": "no",
+      "is_correct": true,
+      "question_type": "comparison",
+      "raw_response": "no"
+    },
+    {
+      "record_id": "Double_AES/2002/page_46.pdf",
+      "turn_index": 3,
+      "question": "and in the second quarter of that year of 2002, what was the average share price?",
+      "gold_answer": 6.36,
+      "predicted_answer": 6.36,
+      "is_correct": true,
+      "question_type": "multi_op",
+      "raw_response": "6.36"
+    },
+    {
+      "record_id": "Double_PNC/2013/page_207.pdf",
+      "turn_index": 0,
+      "question": "in 2014, what percentage did the notional value of derivatives designated as hedging instruments under gaap represent in relation to the fair value?",
+      "gold_answer": 30.44323,
+      "predicted_answer": null,
+      "is_correct": false,
+      "question_type": "division",
+      "raw_response": "I'm sorry, I can only answer questions based on the given document."
+    },
+    {
+      "record_id": "Double_PNC/2013/page_207.pdf",
+      "turn_index": 1,
+      "question": "and which one was higher: the notional amount of those designated derivatives or of the non designated ones?",
+      "gold_answer": "no",
+      "predicted_answer": "no",
+      "is_correct": true,
+      "question_type": "comparison",
+      "raw_response": "no"
+    },
+    {
+      "record_id": "Double_BLL/2010/page_28.pdf",
+      "turn_index": 0,
+      "question": "what was the change in price for ball corporation between 12/31/10 and 12/31/05?",
+      "gold_answer": 78.93,
+      "predicted_answer": 78.93,
+      "is_correct": true,
+      "question_type": "difference",
+      "raw_response": "78.93"
+    },
+    {
+      "record_id": "Double_BLL/2010/page_28.pdf",
+      "turn_index": 1,
+      "question": "so what was the percentage cumulative return during this time?",
+      "gold_answer": 0.7893,
+      "predicted_answer": 0.789,
+      "is_correct": true,
+      "question_type": "percentage/ratio",
+      "raw_response": "78.9%"
+    },
+    {
+      "record_id": "Double_BLL/2010/page_28.pdf",
+      "turn_index": 2,
+      "question": "did the five year total return for ball corporation outperform the dj containers & packaging index?",
+      "gold_answer": "yes",
+      "predicted_answer": "yes",
+      "is_correct": true,
+      "question_type": "comparison",
+      "raw_response": "yes"
+    },
+    {
+      "record_id": "Single_AES/2002/page_46.pdf-1",
+      "turn_index": 0,
+      "question": "what was the variance in the price of common stock from low to high in the first quarter of 2002?",
+      "gold_answer": 13.73,
+      "predicted_answer": 13.73,
+      "is_correct": true,
+      "question_type": "difference",
+      "raw_response": "13.73"
+    },
+    {
+      "record_id": "Single_AES/2002/page_46.pdf-1",
+      "turn_index": 1,
+      "question": "what was the high price of common stock in the first quarter of 2001?",
+      "gold_answer": 60.15,
+      "predicted_answer": 60.15,
+      "is_correct": true,
+      "question_type": "pure_lookup",
+      "raw_response": "60.15"
+    },
+    {
+      "record_id": "Single_AES/2002/page_46.pdf-1",
+      "turn_index": 2,
+      "question": "and what was the low price?",
+      "gold_answer": 41.3,
+      "predicted_answer": 41.3,
+      "is_correct": true,
+      "question_type": "pure_lookup",
+      "raw_response": "41.30"
+    },
+    {
+      "record_id": "Single_AES/2002/page_46.pdf-1",
+      "turn_index": 3,
+      "question": "what was, then, the variance in that price from low to high?",
+      "gold_answer": 18.85,
+      "predicted_answer": 18.85,
+      "is_correct": true,
+      "question_type": "difference",
+      "raw_response": "18.85"
+    },
+    {
+      "record_id": "Single_AES/2002/page_46.pdf-1",
+      "turn_index": 4,
+      "question": "which one is greater: the variance of the price in the first quarter of 2002 or in the first quarter of 2001?",
+      "gold_answer": "no",
+      "predicted_answer": "yes",
+      "is_correct": false,
+      "question_type": "comparison",
+      "raw_response": "yes"
+    },
+    {
+      "record_id": "Double_C/2008/page_102.pdf",
+      "turn_index": 0,
+      "question": "what was the tier 2 capital in 2008?",
+      "gold_answer": 37.4,
+      "predicted_answer": 37.4,
+      "is_correct": true,
+      "question_type": "difference",
+      "raw_response": "37.4"
+    },
+    {
+      "record_id": "Double_C/2008/page_102.pdf",
+      "turn_index": 1,
+      "question": "and what was it in 2007?",
+      "gold_answer": 39.6,
+      "predicted_answer": 39.6,
+      "is_correct": true,
+      "question_type": "difference",
+      "raw_response": "39.6"
+    },
+    {
+      "record_id": "Double_C/2008/page_102.pdf",
+      "turn_index": 2,
+      "question": "how much, then, did the 2008 amount represent in relation to this 2007 one?",
+      "gold_answer": 0.94444,
+      "predicted_answer": 0.9440000000000001,
+      "is_correct": true,
+      "question_type": "percentage/ratio",
+      "raw_response": "94.4%"
+    },
+    {
+      "record_id": "Double_C/2008/page_102.pdf",
+      "turn_index": 3,
+      "question": "and in that last year of the period, what was the total capital?",
+      "gold_answer": 108.4,
+      "predicted_answer": 108.4,
+      "is_correct": true,
+      "question_type": "pure_lookup",
+      "raw_response": "108.4"
+    },
+    {
+      "record_id": "Double_C/2008/page_102.pdf",
+      "turn_index": 4,
+      "question": "what was it in 2007?",
+      "gold_answer": 121.6,
+      "predicted_answer": 121.6,
+      "is_correct": true,
+      "question_type": "pure_lookup",
+      "raw_response": "121.6"
+    },
+    {
+      "record_id": "Double_C/2008/page_102.pdf",
+      "turn_index": 5,
+      "question": "by how much, then, did it increase over the year?",
+      "gold_answer": -13.2,
+      "predicted_answer": -13.2,
+      "is_correct": true,
+      "question_type": "difference",
+      "raw_response": "-13.2"
+    },
+    {
+      "record_id": "Double_MAS/2012/page_70.pdf",
+      "turn_index": 0,
+      "question": "what was the change in total net goodwill between 2010 and 2011?",
+      "gold_answer": -492.0,
+      "predicted_answer": -492.0,
+      "is_correct": true,
+      "question_type": "difference",
+      "raw_response": "-492"
+    },
+    {
+      "record_id": "Double_MAS/2012/page_70.pdf",
+      "turn_index": 1,
+      "question": "and what is this change as a percent of that net goodwill in 2010?",
+      "gold_answer": -0.20646,
+      "predicted_answer": -0.20600000000000002,
+      "is_correct": true,
+      "question_type": "percentage/ratio",
+      "raw_response": "-20.6%"
+    },
+    {
+      "record_id": "Double_MAS/2012/page_70.pdf",
+      "turn_index": 2,
+      "question": "and in that last year of 2011, what percentage of that goodwill was due to cabinets and related products?",
+      "gold_answer": 0.09572,
+      "predicted_answer": 0.096,
+      "is_correct": true,
+      "question_type": "division",
+      "raw_response": "9.6%"
+    },
+    {
+      "record_id": "Single_BLL/2007/page_47.pdf-1",
+      "turn_index": 0,
+      "question": "what is the last year in which payments to participants in the unfunded german plans are expected to be approximately $ 26 million?",
+      "gold_answer": 2012.0,
+      "predicted_answer": 2012.0,
+      "is_correct": true,
+      "question_type": "pure_lookup",
+      "raw_response": "2012"
+    },
+    {
+      "record_id": "Single_BLL/2007/page_47.pdf-1",
+      "turn_index": 1,
+      "question": "and what is the first year?",
+      "gold_answer": 2008.0,
+      "predicted_answer": 2008.0,
+      "is_correct": true,
+      "question_type": "pure_lookup",
+      "raw_response": "2008"
+    },
+    {
+      "record_id": "Single_BLL/2007/page_47.pdf-1",
+      "turn_index": 2,
+      "question": "how many years, then, are comprehended in this period?",
+      "gold_answer": 4.0,
+      "predicted_answer": 5.0,
+      "is_correct": false,
+      "question_type": "difference",
+      "raw_response": "5"
+    },
+    {
+      "record_id": "Single_BLL/2007/page_47.pdf-1",
+      "turn_index": 3,
+      "question": "and what is the total of payments to participants in the unfunded german plans for each of those years?",
+      "gold_answer": 26.0,
+      "predicted_answer": 130.0,
+      "is_correct": false,
+      "question_type": "pure_lookup",
+      "raw_response": "130"
+    },
+    {
+      "record_id": "Single_BLL/2007/page_47.pdf-1",
+      "turn_index": 4,
+      "question": "what is, then, the total amount of those payments in all of the years combined, in million?",
+      "gold_answer": 104.0,
+      "predicted_answer": 266.0,
+      "is_correct": false,
+      "question_type": "multi_op",
+      "raw_response": "266"
+    },
+    {
+      "record_id": "Single_CAT/2017/page_85.pdf-2",
+      "turn_index": 0,
+      "question": "what is the net change in total maximum exposure to loss fro vies from 2016 to 2017?",
+      "gold_answer": -304.0,
+      "predicted_answer": -304.0,
+      "is_correct": true,
+      "question_type": "difference",
+      "raw_response": "-304"
+    },
+    {
+      "record_id": "Single_CAT/2017/page_85.pdf-2",
+      "turn_index": 1,
+      "question": "what is the percent change?",
+      "gold_answer": -0.42458,
+      "predicted_answer": -0.425,
+      "is_correct": true,
+      "question_type": "percentage/ratio",
+      "raw_response": "-42.5%"
+    },
+    {
+      "record_id": "Single_UNP/2008/page_79.pdf-3",
+      "turn_index": 0,
+      "question": "what was the difference in sold receivables between 2007 and 2008?",
+      "gold_answer": 1.7,
+      "predicted_answer": -16.0,
+      "is_correct": false,
+      "question_type": "difference",
+      "raw_response": "-16"
+    },
+    {
+      "record_id": "Single_UNP/2008/page_79.pdf-3",
+      "turn_index": 1,
+      "question": "so what was the percentage change over this time?",
+      "gold_answer": 0.10559,
+      "predicted_answer": -0.027000000000000003,
+      "is_correct": false,
+      "question_type": "percentage/ratio",
+      "raw_response": "-2.7%"
+    },
+    {
+      "record_id": "Double_BLK/2013/page_124.pdf",
+      "turn_index": 0,
+      "question": "what is the difference between the fair and the carrying value of all notes?",
+      "gold_answer": 345.0,
+      "predicted_answer": 345.0,
+      "is_correct": true,
+      "question_type": "difference",
+      "raw_response": "345"
+    },
+    {
+      "record_id": "Double_BLK/2013/page_124.pdf",
+      "turn_index": 1,
+      "question": "and what was that carrying value for only the notes due in 2014?",
+      "gold_answer": 1000.0,
+      "predicted_answer": 1000.0,
+      "is_correct": true,
+      "question_type": "pure_lookup",
+      "raw_response": "1000"
+    },
+    {
+      "record_id": "Double_BLK/2013/page_124.pdf",
+      "turn_index": 2,
+      "question": "what was it for 2015?",
+      "gold_answer": 750.0,
+      "predicted_answer": 750.0,
+      "is_correct": true,
+      "question_type": "pure_lookup",
+      "raw_response": "750"
+    },
+    {
+      "record_id": "Double_BLK/2013/page_124.pdf",
+      "turn_index": 3,
+      "question": "what was, then, the total carrying value for both years?",
+      "gold_answer": 1750.0,
+      "predicted_answer": 1750.0,
+      "is_correct": true,
+      "question_type": "addition",
+      "raw_response": "1750"
+    },
+    {
+      "record_id": "Double_BLK/2013/page_124.pdf",
+      "turn_index": 4,
+      "question": "and including the 2017 notes, what becomes this total?",
+      "gold_answer": 2448.0,
+      "predicted_answer": 2448.0,
+      "is_correct": true,
+      "question_type": "addition",
+      "raw_response": "2448"
+    },
+    {
+      "record_id": "Single_AON/2010/page_115.pdf-4",
+      "turn_index": 0,
+      "question": "what was the difference in total stock-based compensation expense between 2009 and 2010?",
+      "gold_answer": 12.0,
+      "predicted_answer": 12.0,
+      "is_correct": true,
+      "question_type": "difference",
+      "raw_response": "12"
+    },
+    {
+      "record_id": "Single_AON/2010/page_115.pdf-4",
+      "turn_index": 1,
+      "question": "and the specific value for 2009 again?",
+      "gold_answer": 209.0,
+      "predicted_answer": 209.0,
+      "is_correct": true,
+      "question_type": "pure_lookup",
+      "raw_response": "209"
+    },
+    {
+      "record_id": "Single_AON/2010/page_115.pdf-4",
+      "turn_index": 2,
+      "question": "so what was the percentage increase over this time?",
+      "gold_answer": 0.05742,
+      "predicted_answer": 0.057,
+      "is_correct": true,
+      "question_type": "percentage/ratio",
+      "raw_response": "5.7%"
+    },
+    {
+      "record_id": "Single_MSI/2006/page_61.pdf-1",
+      "turn_index": 0,
+      "question": "what is the net change in long-term debt payments from 2007 to 2011?",
+      "gold_answer": 733.0,
+      "predicted_answer": -733.0,
+      "is_correct": false,
+      "question_type": "difference",
+      "raw_response": "-733"
+    },
+    {
+      "record_id": "Single_MSI/2006/page_61.pdf-1",
+      "turn_index": 1,
+      "question": "what is the long-term debt payment in 2007?",
+      "gold_answer": 1340.0,
+      "predicted_answer": 1340.0,
+      "is_correct": true,
+      "question_type": "pure_lookup",
+      "raw_response": "1340"
+    },
+    {
+      "record_id": "Single_MSI/2006/page_61.pdf-1",
+      "turn_index": 2,
+      "question": "what percentage change does this represent?",
+      "gold_answer": 0.54701,
+      "predicted_answer": -0.547,
+      "is_correct": false,
+      "question_type": "percentage/ratio",
+      "raw_response": "-54.7%"
+    },
+    {
+      "record_id": "Single_BLL/2010/page_28.pdf-1",
+      "turn_index": 0,
+      "question": "what is the price of ball corporation in 2010?",
+      "gold_answer": 178.93,
+      "predicted_answer": 178.93,
+      "is_correct": true,
+      "question_type": "pure_lookup",
+      "raw_response": "178.93"
+    },
+    {
+      "record_id": "Single_BLL/2010/page_28.pdf-1",
+      "turn_index": 1,
+      "question": "what is that less an initial $100 investment?",
+      "gold_answer": 78.93,
+      "predicted_answer": 78.93,
+      "is_correct": true,
+      "question_type": "difference",
+      "raw_response": "78.93"
+    },
+    {
+      "record_id": "Single_BLL/2010/page_28.pdf-1",
+      "turn_index": 2,
+      "question": "what is that difference over 100?",
+      "gold_answer": 0.7893,
+      "predicted_answer": 0.789,
+      "is_correct": true,
+      "question_type": "percentage/ratio",
+      "raw_response": "78.9%"
+    },
+    {
+      "record_id": "Single_PNC/2018/page_171.pdf-2",
+      "turn_index": 0,
+      "question": "what is the net change in total commitments to extend credit and other commitments from 2017 to 2018?",
+      "gold_answer": 9091.0,
+      "predicted_answer": 9091.0,
+      "is_correct": true,
+      "question_type": "difference",
+      "raw_response": "9091"
+    },
+    {
+      "record_id": "Single_PNC/2018/page_171.pdf-2",
+      "turn_index": 1,
+      "question": "what is the value in 2017?",
+      "gold_answer": 172521.0,
+      "predicted_answer": 172521.0,
+      "is_correct": true,
+      "question_type": "pure_lookup",
+      "raw_response": "172521"
+    },
+    {
+      "record_id": "Single_PNC/2018/page_171.pdf-2",
+      "turn_index": 2,
+      "question": "what is the net change divided by the 2017 value?",
+      "gold_answer": 0.0527,
+      "predicted_answer": 0.053,
+      "is_correct": true,
+      "question_type": "percentage/ratio",
+      "raw_response": "5.3%"
+    },
+    {
+      "record_id": "Single_BLK/2014/page_119.pdf-1",
+      "turn_index": 0,
+      "question": "what is the ratio of fair value to carrying value?",
+      "gold_answer": 1.07513,
+      "predicted_answer": 1.08,
+      "is_correct": true,
+      "question_type": "division",
+      "raw_response": "1.08"
+    },
+    {
+      "record_id": "Single_BLK/2014/page_119.pdf-1",
+      "turn_index": 1,
+      "question": "what is that less 1?",
+      "gold_answer": 0.07513,
+      "predicted_answer": 0.08,
+      "is_correct": false,
+      "question_type": "percentage/ratio",
+      "raw_response": "0.08"
+    },
+    {
+      "record_id": "Double_GS/2017/page_106.pdf",
+      "turn_index": 0,
+      "question": "between the years of 2015 and 2016, what was the change in the estimated sensitivity to a one basis point increase in credit spreads on financial liabilities for which the fair value option was elected?",
+      "gold_answer": 10.0,
+      "predicted_answer": null,
+      "is_correct": false,
+      "question_type": "difference",
+      "raw_response": "I'm sorry, I can only answer questions based on the given document."
+    },
+    {
+      "record_id": "Double_GS/2017/page_106.pdf",
+      "turn_index": 1,
+      "question": "and in the subsequent year of this period, in 2017, what percentage of the total market risk for positions, accounted for at fair value, that are not included in var, was due to equity?",
+      "gold_answer": 0.56618,
+      "predicted_answer": 0.5660000000000001,
+      "is_correct": true,
+      "question_type": "division",
+      "raw_response": "56.6%"
+    },
+    {
+      "record_id": "Double_ABMD/2006/page_75.pdf",
+      "turn_index": 0,
+      "question": "what was the total of operating leases in 2007?",
+      "gold_answer": 1703.0,
+      "predicted_answer": 1703.0,
+      "is_correct": true,
+      "question_type": "pure_lookup",
+      "raw_response": "1703"
+    },
+    {
+      "record_id": "Double_ABMD/2006/page_75.pdf",
+      "turn_index": 1,
+      "question": "and what was it in 2008?",
+      "gold_answer": 1371.0,
+      "predicted_answer": 1371.0,
+      "is_correct": true,
+      "question_type": "pure_lookup",
+      "raw_response": "1371"
+    },
+    {
+      "record_id": "Double_ABMD/2006/page_75.pdf",
+      "turn_index": 2,
+      "question": "what was, then, the decline over the year?",
+      "gold_answer": 332.0,
+      "predicted_answer": -332.0,
+      "is_correct": false,
+      "question_type": "difference",
+      "raw_response": "-332"
+    },
+    {
+      "record_id": "Double_ABMD/2006/page_75.pdf",
+      "turn_index": 3,
+      "question": "and what is this decline as a portion of the 2007 total?",
+      "gold_answer": 0.19495,
+      "predicted_answer": 0.195,
+      "is_correct": true,
+      "question_type": "percentage/ratio",
+      "raw_response": "19.5%"
+    },
+    {
+      "record_id": "Double_ABMD/2006/page_75.pdf",
+      "turn_index": 4,
+      "question": "and in the year before, what was the lease expense?",
+      "gold_answer": 1262000.0,
+      "predicted_answer": 1262000.0,
+      "is_correct": true,
+      "question_type": "pure_lookup",
+      "raw_response": "1262000"
+    },
+    {
+      "record_id": "Double_ABMD/2006/page_75.pdf",
+      "turn_index": 5,
+      "question": "and what percentage of it was due to the non-recurring charge for the office facility closing?",
+      "gold_answer": 0.04596,
+      "predicted_answer": 0.046,
+      "is_correct": true,
+      "question_type": "division",
+      "raw_response": "4.6%"
+    },
+    {
+      "record_id": "Single_ZBH/2003/page_58.pdf-1",
+      "turn_index": 0,
+      "question": "what were net inventories in 2003?",
+      "gold_answer": 527.7,
+      "predicted_answer": 527.7,
+      "is_correct": true,
+      "question_type": "pure_lookup",
+      "raw_response": "527.7"
+    },
+    {
+      "record_id": "Single_ZBH/2003/page_58.pdf-1",
+      "turn_index": 1,
+      "question": "what were they in 2002?",
+      "gold_answer": 257.6,
+      "predicted_answer": 257.6,
+      "is_correct": true,
+      "question_type": "pure_lookup",
+      "raw_response": "257.6"
+    },
+    {
+      "record_id": "Single_ZBH/2003/page_58.pdf-1",
+      "turn_index": 2,
+      "question": "what is the ratio of 2003 to 2002?",
+      "gold_answer": 2.04852,
+      "predicted_answer": 2.049,
+      "is_correct": true,
+      "question_type": "division",
+      "raw_response": "204.9%"
+    },
+    {
+      "record_id": "Single_ZBH/2003/page_58.pdf-1",
+      "turn_index": 3,
+      "question": "what is that less 1?",
+      "gold_answer": 1.04852,
+      "predicted_answer": 1.0490000000000002,
+      "is_correct": true,
+      "question_type": "percentage/ratio",
+      "raw_response": "104.9%"
+    },
+    {
+      "record_id": "Double_DRE/2013/page_39.pdf",
+      "turn_index": 0,
+      "question": "what was the percentage of the total second generation capital expenditures by reportable operating segment that was office related in 2012?",
+      "gold_answer": 0.47104,
+      "predicted_answer": 0.47100000000000003,
+      "is_correct": true,
+      "question_type": "division",
+      "raw_response": "47.1%"
+    },
+    {
+      "record_id": "Double_DRE/2013/page_39.pdf",
+      "turn_index": 1,
+      "question": "what was the percent of the debt maturities outstanding at 12/31/12 that was unsecured debt?",
+      "gold_answer": 0.72093,
+      "predicted_answer": null,
+      "is_correct": false,
+      "question_type": "division",
+      "raw_response": "I'm sorry, I can only answer questions based on the given document."
+    },
+    {
+      "record_id": "Single_HWM/2017/page_41.pdf-1",
+      "turn_index": 0,
+      "question": "what is the ratio of common stock outstanding shares post split to prior?",
+      "gold_answer": 0.30769,
+      "predicted_answer": 0.308,
+      "is_correct": true,
+      "question_type": "division",
+      "raw_response": "30.8%"
+    },
+    {
+      "record_id": "Single_HWM/2017/page_41.pdf-1",
+      "turn_index": 1,
+      "question": "what is 1 less that quotient?",
+      "gold_answer": 0.69231,
+      "predicted_answer": 0.6920000000000001,
+      "is_correct": true,
+      "question_type": "percentage/ratio",
+      "raw_response": "69.2%"
+    },
+    {
+      "record_id": "Double_PM/2017/page_38.pdf",
+      "turn_index": 0,
+      "question": "what was, in millions, the operating income in 2017?",
+      "gold_answer": 11503.0,
+      "predicted_answer": 11503.0,
+      "is_correct": true,
+      "question_type": "pure_lookup",
+      "raw_response": "11503"
+    },
+    {
+      "record_id": "Double_PM/2017/page_38.pdf",
+      "turn_index": 1,
+      "question": "and what was it in 2016?",
+      "gold_answer": 10815.0,
+      "predicted_answer": 10815.0,
+      "is_correct": true,
+      "question_type": "pure_lookup",
+      "raw_response": "10815"
+    },
+    {
+      "record_id": "Double_PM/2017/page_38.pdf",
+      "turn_index": 2,
+      "question": "what was, then, the change over the year, in millions?",
+      "gold_answer": 688.0,
+      "predicted_answer": 688.0,
+      "is_correct": true,
+      "question_type": "difference",
+      "raw_response": "688"
+    },
+    {
+      "record_id": "Double_PM/2017/page_38.pdf",
+      "turn_index": 3,
+      "question": "and in the previous year, what was the decline in the net earnings, also in millions?",
+      "gold_answer": 932.0,
+      "predicted_answer": 932.0,
+      "is_correct": true,
+      "question_type": "pure_lookup",
+      "raw_response": "932"
+    },
+    {
+      "record_id": "Double_PM/2017/page_38.pdf",
+      "turn_index": 4,
+      "question": "what is that as a percentage of the 2015 net earnings?",
+      "gold_answer": 0.134,
+      "predicted_answer": 0.134,
+      "is_correct": true,
+      "question_type": "pure_lookup",
+      "raw_response": "13.4%"
+    },
+    {
+      "record_id": "Double_PM/2017/page_38.pdf",
+      "turn_index": 5,
+      "question": "what, then, can be concluded to have been those 2015 earnings, in millions?",
+      "gold_answer": 6955.22388,
+      "predicted_answer": 6932.0,
+      "is_correct": true,
+      "question_type": "division",
+      "raw_response": "6932"
+    },
+    {
+      "record_id": "Double_PM/2017/page_38.pdf",
+      "turn_index": 6,
+      "question": "and what is that in billions?",
+      "gold_answer": 6.95522,
+      "predicted_answer": 6.932,
+      "is_correct": true,
+      "question_type": "percentage/ratio",
+      "raw_response": "6.932"
+    },
+    {
+      "record_id": "Double_JPM/2005/page_37.pdf",
+      "turn_index": 0,
+      "question": "what was the percentage of total segment operations that was made of investment banking in 2005?",
+      "gold_answer": 0.34769,
+      "predicted_answer": 0.348,
+      "is_correct": true,
+      "question_type": "division",
+      "raw_response": "34.8%"
+    },
+    {
+      "record_id": "Double_JPM/2005/page_37.pdf",
+      "turn_index": 1,
+      "question": "what would 2005 operating income be without the commercial banking segment?",
+      "gold_answer": 9514.0,
+      "predicted_answer": 9514.0,
+      "is_correct": true,
+      "question_type": "difference",
+      "raw_response": "9514"
+    },
+    {
+      "record_id": "Double_CME/2017/page_97.pdf",
+      "turn_index": 0,
+      "question": "between the years of 2016 and 2017, what was the change in the number of class a common stocks issued and outstanding?",
+      "gold_answer": 995.0,
+      "predicted_answer": 995.0,
+      "is_correct": true,
+      "question_type": "difference",
+      "raw_response": "995"
+    },
+    {
+      "record_id": "Double_CME/2017/page_97.pdf",
+      "turn_index": 1,
+      "question": "and in that year of 2017, what percentage did this number represent in relation to the total amount of class a common stock authorized?",
+      "gold_answer": 0.33924,
+      "predicted_answer": 0.33899999999999997,
+      "is_correct": true,
+      "question_type": "division",
+      "raw_response": "33.9%"
+    },
+    {
+      "record_id": "Double_ETR/2017/page_114.pdf",
+      "turn_index": 0,
+      "question": "what was the total of payments for entergy arkansas, in millions?",
+      "gold_answer": 6.0,
+      "predicted_answer": 2.0,
+      "is_correct": false,
+      "question_type": "pure_lookup",
+      "raw_response": "2"
+    },
+    {
+      "record_id": "Double_ETR/2017/page_114.pdf",
+      "turn_index": 1,
+      "question": "and what was it for entergy louisiana?",
+      "gold_answer": 2.0,
+      "predicted_answer": 6.0,
+      "is_correct": false,
+      "question_type": "pure_lookup",
+      "raw_response": "6"
+    },
+    {
+      "record_id": "Double_ETR/2017/page_114.pdf",
+      "turn_index": 2,
+      "question": "what was, then, the difference between them?",
+      "gold_answer": 4.0,
+      "predicted_answer": 4.0,
+      "is_correct": true,
+      "question_type": "difference",
+      "raw_response": "4"
+    },
+    {
+      "record_id": "Double_ETR/2017/page_114.pdf",
+      "turn_index": 3,
+      "question": "and what was the entergy louisiana amount as a percent of the entergy arkansas one?",
+      "gold_answer": 0.33333,
+      "predicted_answer": 3.0,
+      "is_correct": false,
+      "question_type": "division",
+      "raw_response": "300.0%"
+    },
+    {
+      "record_id": "Single_DRE/2007/page_59.pdf-1",
+      "turn_index": 0,
+      "question": "what was the value of liabilities assumed?",
+      "gold_answer": 5829.0,
+      "predicted_answer": 154356.0,
+      "is_correct": false,
+      "question_type": "pure_lookup",
+      "raw_response": "154356"
+    },
+    {
+      "record_id": "Single_DRE/2007/page_59.pdf-1",
+      "turn_index": 1,
+      "question": "what is the positive value of debt assumed?",
+      "gold_answer": 148527.0,
+      "predicted_answer": 148527.0,
+      "is_correct": true,
+      "question_type": "pure_lookup",
+      "raw_response": "148527"
+    },
+    {
+      "record_id": "Single_DRE/2007/page_59.pdf-1",
+      "turn_index": 2,
+      "question": "what is the sum?",
+      "gold_answer": 154356.0,
+      "predicted_answer": 154356.0,
+      "is_correct": true,
+      "question_type": "addition",
+      "raw_response": "154356"
+    },
+    {
+      "record_id": "Single_DRE/2007/page_59.pdf-1",
+      "turn_index": 3,
+      "question": "what is the sum over the value of total assets acquired?",
+      "gold_answer": 0.17792,
+      "predicted_answer": 0.17800000000000002,
+      "is_correct": true,
+      "question_type": "multi_op",
+      "raw_response": "17.8%"
+    },
+    {
+      "record_id": "Double_LMT/2017/page_80.pdf",
+      "turn_index": 0,
+      "question": "what was the total weighted average common shares outstanding for diluted computations in 2016 and 2017?",
+      "gold_answer": 593.7,
+      "predicted_answer": 593.7,
+      "is_correct": true,
+      "question_type": "addition",
+      "raw_response": "593.7"
+    },
+    {
+      "record_id": "Double_LMT/2017/page_80.pdf",
+      "turn_index": 1,
+      "question": "and including the value for 2015?",
+      "gold_answer": 908.4,
+      "predicted_answer": 908.4,
+      "is_correct": true,
+      "question_type": "addition",
+      "raw_response": "908.4"
+    },
+    {
+      "record_id": "Double_LMT/2017/page_80.pdf",
+      "turn_index": 2,
+      "question": "so what was the average during this time?",
+      "gold_answer": 302.8,
+      "predicted_answer": 302.8,
+      "is_correct": true,
+      "question_type": "multi_op",
+      "raw_response": "302.8"
+    },
+    {
+      "record_id": "Double_LMT/2017/page_80.pdf",
+      "turn_index": 3,
+      "question": "how much did the weighted average common shares outstanding for diluted computations change between 2016 and 2017?",
+      "gold_answer": -12.5,
+      "predicted_answer": -12.5,
+      "is_correct": true,
+      "question_type": "difference",
+      "raw_response": "-12.5"
+    },
+    {
+      "record_id": "Double_JPM/2018/page_110.pdf",
+      "turn_index": 0,
+      "question": "what was the amount of the afs investment securities in 2018?",
+      "gold_answer": 228681.0,
+      "predicted_answer": 228681.0,
+      "is_correct": true,
+      "question_type": "pure_lookup",
+      "raw_response": "228681"
+    },
+    {
+      "record_id": "Double_JPM/2018/page_110.pdf",
+      "turn_index": 1,
+      "question": "and what was it in 2017?",
+      "gold_answer": 200247.0,
+      "predicted_answer": 200247.0,
+      "is_correct": true,
+      "question_type": "pure_lookup",
+      "raw_response": "200247"
+    },
+    {
+      "record_id": "Double_JPM/2018/page_110.pdf",
+      "turn_index": 2,
+      "question": "what was, then, the combined total for the two years?",
+      "gold_answer": 428928.0,
+      "predicted_answer": 428928.0,
+      "is_correct": true,
+      "question_type": "addition",
+      "raw_response": "428928"
+    },
+    {
+      "record_id": "Double_JPM/2018/page_110.pdf",
+      "turn_index": 3,
+      "question": "including 2016, what then becomes this total?",
+      "gold_answer": 665598.0,
+      "predicted_answer": 665598.0,
+      "is_correct": true,
+      "question_type": "addition",
+      "raw_response": "665598"
+    },
+    {
+      "record_id": "Double_JPM/2018/page_110.pdf",
+      "turn_index": 4,
+      "question": "and what was the average between the three years?",
+      "gold_answer": 221866.0,
+      "predicted_answer": 221866.0,
+      "is_correct": true,
+      "question_type": "multi_op",
+      "raw_response": "221866"
+    },
+    {
+      "record_id": "Double_JPM/2018/page_110.pdf",
+      "turn_index": 5,
+      "question": "and between the last two years of that period, from 2017 to 2018, what was the change in the ending available for sale investment securities?",
+      "gold_answer": 28434.0,
+      "predicted_answer": 28434.0,
+      "is_correct": true,
+      "question_type": "difference",
+      "raw_response": "28434"
+    },
+    {
+      "record_id": "Single_DVN/2014/page_85.pdf-2",
+      "turn_index": 0,
+      "question": "how much does the total of intangibles represent in relation to the total amortization in 2014?",
+      "gold_answer": 0.8,
+      "predicted_answer": 15.806,
+      "is_correct": false,
+      "question_type": "division",
+      "raw_response": "1580.6%"
+    },
+    {
+      "record_id": "Single_DVN/2014/page_85.pdf-2",
+      "turn_index": 1,
+      "question": "and how much is that in percentage?",
+      "gold_answer": 80.0,
+      "predicted_answer": 15.806,
+      "is_correct": false,
+      "question_type": "multi_op",
+      "raw_response": "1580.6%"
+    },
+    {
+      "record_id": "Double_LMT/2006/page_90.pdf",
+      "turn_index": 0,
+      "question": "as of december 31, 2006, what was the total of the future minimum lease commitments for all operating leases that have a remaining term of more than one year?",
+      "gold_answer": 1100.0,
+      "predicted_answer": 1100000000.0,
+      "is_correct": false,
+      "question_type": "multiplication",
+      "raw_response": "1100000000"
+    },
+    {
+      "record_id": "Double_LMT/2006/page_90.pdf",
+      "turn_index": 1,
+      "question": "and what percentage from those commitments was due in 2007?",
+      "gold_answer": 0.26182,
+      "predicted_answer": 0.262,
+      "is_correct": true,
+      "question_type": "multi_op",
+      "raw_response": "26.2%"
+    },
+    {
+      "record_id": "Double_LMT/2006/page_90.pdf",
+      "turn_index": 2,
+      "question": "and in the precedent year of that date, in 2005, what was the rental expense under operating leases?",
+      "gold_answer": 324.0,
+      "predicted_answer": 324000000.0,
+      "is_correct": false,
+      "question_type": "pure_lookup",
+      "raw_response": "324000000"
+    },
+    {
+      "record_id": "Double_LMT/2006/page_90.pdf",
+      "turn_index": 3,
+      "question": "what was it in 2004?",
+      "gold_answer": 318.0,
+      "predicted_answer": 318000000.0,
+      "is_correct": false,
+      "question_type": "pure_lookup",
+      "raw_response": "318000000"
+    },
+    {
+      "record_id": "Double_LMT/2006/page_90.pdf",
+      "turn_index": 4,
+      "question": "what was, then, the change over the year?",
+      "gold_answer": 6.0,
+      "predicted_answer": 6000000.0,
+      "is_correct": false,
+      "question_type": "difference",
+      "raw_response": "6000000"
+    },
+    {
+      "record_id": "Double_LMT/2006/page_90.pdf",
+      "turn_index": 5,
+      "question": "and what was this change as a percent of the 2004 expense?",
+      "gold_answer": 0.01887,
+      "predicted_answer": 0.019,
+      "is_correct": true,
+      "question_type": "percentage/ratio",
+      "raw_response": "1.9%"
+    },
+    {
+      "record_id": "Single_DVN/2007/page_58.pdf-2",
+      "turn_index": 0,
+      "question": "what is the value of mmboe from canada divided by the total?",
+      "gold_answer": 0.24691,
+      "predicted_answer": 0.247,
+      "is_correct": true,
+      "question_type": "division",
+      "raw_response": "24.7%"
+    },
+    {
+      "record_id": "Single_DVN/2007/page_58.pdf-2",
+      "turn_index": 1,
+      "question": "what is that times 100?",
+      "gold_answer": 24.69136,
+      "predicted_answer": 24.7,
+      "is_correct": true,
+      "question_type": "multi_op",
+      "raw_response": "24.7"
+    },
+    {
+      "record_id": "Single_DRE/2007/page_59.pdf-2",
+      "turn_index": 0,
+      "question": "what is the total goodwill?",
+      "gold_answer": 14722.0,
+      "predicted_answer": 14722.0,
+      "is_correct": true,
+      "question_type": "pure_lookup",
+      "raw_response": "14722"
+    },
+    {
+      "record_id": "Single_DRE/2007/page_59.pdf-2",
+      "turn_index": 1,
+      "question": "what about total assets?",
+      "gold_answer": 867558.0,
+      "predicted_answer": 867558.0,
+      "is_correct": true,
+      "question_type": "pure_lookup",
+      "raw_response": "867558"
+    },
+    {
+      "record_id": "Single_DRE/2007/page_59.pdf-2",
+      "turn_index": 2,
+      "question": "what fraction comes from goodwill?",
+      "gold_answer": 0.01697,
+      "predicted_answer": 0.017,
+      "is_correct": true,
+      "question_type": "division",
+      "raw_response": "1.7%"
+    },
+    {
+      "record_id": "Single_DRE/2007/page_59.pdf-2",
+      "turn_index": 3,
+      "question": "what about in percentage?",
+      "gold_answer": 1.69695,
+      "predicted_answer": 0.017,
+      "is_correct": true,
+      "question_type": "multi_op",
+      "raw_response": "1.7%"
+    },
+    {
+      "record_id": "Single_LMT/2006/page_90.pdf-1",
+      "turn_index": 0,
+      "question": "what is the total operating leases that have a remaining term of more than one year, in billions?",
+      "gold_answer": 1.1,
+      "predicted_answer": 1.1,
+      "is_correct": true,
+      "question_type": "pure_lookup",
+      "raw_response": "1.1"
+    },
+    {
+      "record_id": "Single_LMT/2006/page_90.pdf-1",
+      "turn_index": 1,
+      "question": "what about in millions?",
+      "gold_answer": 1100.0,
+      "predicted_answer": 1100.0,
+      "is_correct": true,
+      "question_type": "multiplication",
+      "raw_response": "1100"
+    },
+    {
+      "record_id": "Single_LMT/2006/page_90.pdf-1",
+      "turn_index": 2,
+      "question": "what amount is due in 2007?",
+      "gold_answer": 288.0,
+      "predicted_answer": 288.0,
+      "is_correct": true,
+      "question_type": "pure_lookup",
+      "raw_response": "288"
+    },
+    {
+      "record_id": "Single_LMT/2006/page_90.pdf-1",
+      "turn_index": 3,
+      "question": "what proportion does this represent?",
+      "gold_answer": 0.26182,
+      "predicted_answer": 0.262,
+      "is_correct": true,
+      "question_type": "multi_op",
+      "raw_response": "26.2%"
+    },
+    {
+      "record_id": "Single_BLL/2007/page_35.pdf-1",
+      "turn_index": 0,
+      "question": "what was the total value spent on the repurchase of shares during october 2007?",
+      "gold_answer": 37754280.76,
+      "predicted_answer": 37754280.76,
+      "is_correct": true,
+      "question_type": "multiplication",
+      "raw_response": "37754280.76"
+    },
+    {
+      "record_id": "Single_BLL/2007/page_35.pdf-1",
+      "turn_index": 1,
+      "question": "and how much is that in millions?",
+      "gold_answer": 37.75428,
+      "predicted_answer": 37.75428076,
+      "is_correct": true,
+      "question_type": "multi_op",
+      "raw_response": "37.75428076"
+    },
+    {
+      "record_id": "Double_ETR/2003/page_84.pdf",
+      "turn_index": 0,
+      "question": "as of december 31, 2003, what was the total amount of long-term debt due in the years of 2004 and 2005, in thousands?",
+      "gold_answer": 965635.0,
+      "predicted_answer": 965635.0,
+      "is_correct": true,
+      "question_type": "addition",
+      "raw_response": "965635"
+    },
+    {
+      "record_id": "Double_ETR/2003/page_84.pdf",
+      "turn_index": 1,
+      "question": "what is that in millions?",
+      "gold_answer": 965.635,
+      "predicted_answer": 965.635,
+      "is_correct": true,
+      "question_type": "multi_op",
+      "raw_response": "965.635"
+    },
+    {
+      "record_id": "Double_ETR/2003/page_84.pdf",
+      "turn_index": 2,
+      "question": "and including the long-term debt due in 2006, what then becomes that total amount?",
+      "gold_answer": 1041531.0,
+      "predicted_answer": 1041531.0,
+      "is_correct": true,
+      "question_type": "addition",
+      "raw_response": "1041531"
+    },
+    {
+      "record_id": "Double_ETR/2003/page_84.pdf",
+      "turn_index": 3,
+      "question": "how much is this three year amount in millions?",
+      "gold_answer": 1041.531,
+      "predicted_answer": 1041.531,
+      "is_correct": true,
+      "question_type": "multi_op",
+      "raw_response": "1041.531"
+    },
+    {
+      "record_id": "Single_SNPS/2006/page_69.pdf-1",
+      "turn_index": 0,
+      "question": "what is the total acquired intangible assets in thousands?",
+      "gold_answer": 8500.0,
+      "predicted_answer": 8500.0,
+      "is_correct": true,
+      "question_type": "multiplication",
+      "raw_response": "8500"
+    },
+    {
+      "record_id": "Single_SNPS/2006/page_69.pdf-1",
+      "turn_index": 1,
+      "question": "what is the total purchase price in thousands?",
+      "gold_answer": 15704.0,
+      "predicted_answer": 15704.0,
+      "is_correct": true,
+      "question_type": "pure_lookup",
+      "raw_response": "15704"
+    },
+    {
+      "record_id": "Single_SNPS/2006/page_69.pdf-1",
+      "turn_index": 2,
+      "question": "what portion of the total purchase price is for intangible assets?",
+      "gold_answer": 0.54126,
+      "predicted_answer": 0.541,
+      "is_correct": true,
+      "question_type": "multi_op",
+      "raw_response": "54.1%"
+    },
+    {
+      "record_id": "Double_FBHS/2017/page_23.pdf",
+      "turn_index": 0,
+      "question": "in the year of 2017, what percentage of the net sales were for international markets?",
+      "gold_answer": 0.25,
+      "predicted_answer": null,
+      "is_correct": false,
+      "question_type": "pure_lookup",
+      "raw_response": "I'm sorry, I can only answer questions based on the given document."
+    },
+    {
+      "record_id": "Double_FBHS/2017/page_23.pdf",
+      "turn_index": 1,
+      "question": "and what were those net sales?",
+      "gold_answer": 5283.3,
+      "predicted_answer": null,
+      "is_correct": false,
+      "question_type": "pure_lookup",
+      "raw_response": "Which segment are you referring to?"
+    },
+    {
+      "record_id": "Double_FBHS/2017/page_23.pdf",
+      "turn_index": 2,
+      "question": "what, then, was the amount correspondent to that percentage?",
+      "gold_answer": 1320.825,
+      "predicted_answer": null,
+      "is_correct": false,
+      "question_type": "multiplication",
+      "raw_response": "Which segment are you referring to?"
+    },
+    {
+      "record_id": "Double_FBHS/2017/page_23.pdf",
+      "turn_index": 3,
+      "question": "and from 2016 to that year, what was the increase in the sales of cabinets?",
+      "gold_answer": 69.3,
+      "predicted_answer": 69.3,
+      "is_correct": true,
+      "question_type": "difference",
+      "raw_response": "69.3"
+    },
+    {
+      "record_id": "Double_FBHS/2017/page_23.pdf",
+      "turn_index": 4,
+      "question": "what percentage did this increase represent in relation to those sales in 2016?",
+      "gold_answer": 0.0289,
+      "predicted_answer": 0.028999999999999998,
+      "is_correct": true,
+      "question_type": "percentage/ratio",
+      "raw_response": "2.9%"
+    },
+    {
+      "record_id": "Single_IP/2009/page_37.pdf-1",
+      "turn_index": 0,
+      "question": "what was the total of north american consumer packaging net sales in 2009, in millions?",
+      "gold_answer": 2200.0,
+      "predicted_answer": 2200.0,
+      "is_correct": true,
+      "question_type": "multiplication",
+      "raw_response": "2200"
+    },
+    {
+      "record_id": "Single_IP/2009/page_37.pdf-1",
+      "turn_index": 1,
+      "question": "and how much does this total represent in relation to the total consumer packaging sales of that year, in percentage?",
+      "gold_answer": 0.71895,
+      "predicted_answer": 0.7190000000000001,
+      "is_correct": true,
+      "question_type": "multi_op",
+      "raw_response": "71.9%"
+    },
+    {
+      "record_id": "Double_DVN/2014/page_85.pdf",
+      "turn_index": 0,
+      "question": "what was the total amortization amount in the years of 2015 to 2018?",
+      "gold_answer": 180.0,
+      "predicted_answer": 180.0,
+      "is_correct": true,
+      "question_type": "multiplication",
+      "raw_response": "180"
+    },
+    {
+      "record_id": "Double_DVN/2014/page_85.pdf",
+      "turn_index": 1,
+      "question": "including 2019, what becomes this total?",
+      "gold_answer": 224.0,
+      "predicted_answer": 224.0,
+      "is_correct": true,
+      "question_type": "multi_op",
+      "raw_response": "224"
+    },
+    {
+      "record_id": "Double_DVN/2014/page_85.pdf",
+      "turn_index": 2,
+      "question": "and what was the average amount between those five years?",
+      "gold_answer": 44.8,
+      "predicted_answer": 44.8,
+      "is_correct": true,
+      "question_type": "multi_op",
+      "raw_response": "44.8"
+    },
+    {
+      "record_id": "Double_DVN/2014/page_85.pdf",
+      "turn_index": 3,
+      "question": "and in the first year of that period, how much was the amortization expense for intangibles of the previous year as a portion of that amortization amount?",
+      "gold_answer": 0.8,
+      "predicted_answer": 0.8,
+      "is_correct": true,
+      "question_type": "division",
+      "raw_response": "80.0%"
+    },
+    {
+      "record_id": "Double_DVN/2014/page_85.pdf",
+      "turn_index": 4,
+      "question": "what is that in percentage?",
+      "gold_answer": 80.0,
+      "predicted_answer": 0.8,
+      "is_correct": true,
+      "question_type": "multi_op",
+      "raw_response": "80.0%"
+    },
+    {
+      "record_id": "Single_CME/2017/page_97.pdf-4",
+      "turn_index": 0,
+      "question": "what is 1000 times the number of votes from class b-3 common stock authorized issued and outstanding in 2017?",
+      "gold_answer": 1300.0,
+      "predicted_answer": 1300.0,
+      "is_correct": true,
+      "question_type": "multiplication",
+      "raw_response": "1300"
+    },
+    {
+      "record_id": "Single_CME/2017/page_97.pdf-4",
+      "turn_index": 1,
+      "question": "what is that times 1?",
+      "gold_answer": 1300.0,
+      "predicted_answer": 1300.0,
+      "is_correct": true,
+      "question_type": "multiplication",
+      "raw_response": "1300"
+    },
+    {
+      "record_id": "Double_IP/2007/page_31.pdf",
+      "turn_index": 0,
+      "question": "in the year of 2007, what was the amount of the industrial packaging sales that was from europe, in millions?",
+      "gold_answer": 1100.0,
+      "predicted_answer": 1100.0,
+      "is_correct": true,
+      "question_type": "multiplication",
+      "raw_response": "1100"
+    },
+    {
+      "record_id": "Double_IP/2007/page_31.pdf",
+      "turn_index": 1,
+      "question": "and what was the total of those sales?",
+      "gold_answer": 5245.0,
+      "predicted_answer": 5245.0,
+      "is_correct": true,
+      "question_type": "pure_lookup",
+      "raw_response": "5245"
+    },
+    {
+      "record_id": "Double_IP/2007/page_31.pdf",
+      "turn_index": 2,
+      "question": "what percentage, then, of this total did that amount represent?",
+      "gold_answer": 0.20972,
+      "predicted_answer": 0.21,
+      "is_correct": true,
+      "question_type": "multi_op",
+      "raw_response": "21.0%"
+    },
+    {
+      "record_id": "Double_IP/2007/page_31.pdf",
+      "turn_index": 3,
+      "question": "and what was this percentage in the previous year, in 2006?",
+      "gold_answer": 0.20305,
+      "predicted_answer": 0.203,
+      "is_correct": true,
+      "question_type": "multi_op",
+      "raw_response": "20.3%"
+    },
+    {
+      "record_id": "Single_IPG/2008/page_21.pdf-1",
+      "turn_index": 0,
+      "question": "what was the total value of the shares purchased in october?",
+      "gold_answer": 177926.96,
+      "predicted_answer": 177926.96,
+      "is_correct": true,
+      "question_type": "multiplication",
+      "raw_response": "177926.96"
+    },
+    {
+      "record_id": "Single_IPG/2008/page_21.pdf-1",
+      "turn_index": 1,
+      "question": "and what was it for november?",
+      "gold_answer": 14476.32,
+      "predicted_answer": 14476.32,
+      "is_correct": true,
+      "question_type": "multiplication",
+      "raw_response": "14476.32"
+    },
+    {
+      "record_id": "Single_IPG/2008/page_21.pdf-1",
+      "turn_index": 2,
+      "question": "how much does the october total value represent in relation to the november one?",
+      "gold_answer": 12.2909,
+      "predicted_answer": 12.290999999999999,
+      "is_correct": true,
+      "question_type": "multi_op",
+      "raw_response": "1229.1%"
+    },
+    {
+      "record_id": "Single_IPG/2008/page_21.pdf-1",
+      "turn_index": 3,
+      "question": "and how much is that in percentage?",
+      "gold_answer": 1229.08971,
+      "predicted_answer": 12.290999999999999,
+      "is_correct": true,
+      "question_type": "multi_op",
+      "raw_response": "1229.1%"
+    },
+    {
+      "record_id": "Single_ETR/2002/page_86.pdf-3",
+      "turn_index": 0,
+      "question": "what is the value of other sinking fund requirements times 1000?",
+      "gold_answer": 30200.0,
+      "predicted_answer": 30200.0,
+      "is_correct": true,
+      "question_type": "multiplication",
+      "raw_response": "30200"
+    },
+    {
+      "record_id": "Single_ETR/2002/page_86.pdf-3",
+      "turn_index": 1,
+      "question": "what is that divided by the annual long-term debt maturities ( excluding lease obligations ) and annual cash sinking fund requirements for debt outstanding in 2007?",
+      "gold_answer": 0.06354,
+      "predicted_answer": 0.064,
+      "is_correct": true,
+      "question_type": "multi_op",
+      "raw_response": "6.4%"
+    },
+    {
+      "record_id": "Single_ETR/2002/page_24.pdf-4",
+      "turn_index": 0,
+      "question": "what were operating revenues in 2002?",
+      "gold_answer": 1.2,
+      "predicted_answer": 1200000000.0,
+      "is_correct": false,
+      "question_type": "pure_lookup",
+      "raw_response": "1200000000"
+    },
+    {
+      "record_id": "Single_ETR/2002/page_24.pdf-4",
+      "turn_index": 1,
+      "question": "what is that times 1000?",
+      "gold_answer": 1200.0,
+      "predicted_answer": 1200000000000.0,
+      "is_correct": false,
+      "question_type": "multiplication",
+      "raw_response": "1200000000000"
+    },
+    {
+      "record_id": "Single_ETR/2002/page_24.pdf-4",
+      "turn_index": 2,
+      "question": "what was the amount operating revenues increased in 2002?",
+      "gold_answer": 411.0,
+      "predicted_answer": 411000000.0,
+      "is_correct": false,
+      "question_type": "pure_lookup",
+      "raw_response": "411000000"
+    },
+    {
+      "record_id": "Single_ETR/2002/page_24.pdf-4",
+      "turn_index": 3,
+      "question": "what is the prior product less the amount operating revenues increased?",
+      "gold_answer": 789.0,
+      "predicted_answer": 1199589000000.0,
+      "is_correct": false,
+      "question_type": "multi_op",
+      "raw_response": "1199589000000"
+    },
+    {
+      "record_id": "Single_ETR/2002/page_24.pdf-4",
+      "turn_index": 4,
+      "question": "what is that over the amount operating revenues increased?",
+      "gold_answer": 1.91971,
+      "predicted_answer": 2918.70802919708,
+      "is_correct": false,
+      "question_type": "multi_op",
+      "raw_response": "2918.70802919708"
+    },
+    {
+      "record_id": "Double_SNPS/2006/page_69.pdf",
+      "turn_index": 0,
+      "question": "what was the total of intangible assets, in millions?",
+      "gold_answer": 8.5,
+      "predicted_answer": 8.5,
+      "is_correct": true,
+      "question_type": "pure_lookup",
+      "raw_response": "8.5"
+    },
+    {
+      "record_id": "Double_SNPS/2006/page_69.pdf",
+      "turn_index": 1,
+      "question": "what is that in thousands?",
+      "gold_answer": 8500.0,
+      "predicted_answer": 8500.0,
+      "is_correct": true,
+      "question_type": "multiplication",
+      "raw_response": "8500"
+    },
+    {
+      "record_id": "Double_SNPS/2006/page_69.pdf",
+      "turn_index": 2,
+      "question": "and what percentage did this total represent in relation to the total purchase price?",
+      "gold_answer": 0.54126,
+      "predicted_answer": 0.541,
+      "is_correct": true,
+      "question_type": "multi_op",
+      "raw_response": "54.1%"
+    },
+    {
+      "record_id": "Double_SNPS/2006/page_69.pdf",
+      "turn_index": 3,
+      "question": "and what percentage did the goodwill represent?",
+      "gold_answer": 0.21651,
+      "predicted_answer": 0.217,
+      "is_correct": true,
+      "question_type": "multi_op",
+      "raw_response": "21.7%"
+    },
+    {
+      "record_id": "Single_C/2017/page_328.pdf-4",
+      "turn_index": 0,
+      "question": "what is the value of s&p financials in 2016?",
+      "gold_answer": 188.9,
+      "predicted_answer": 188.9,
+      "is_correct": true,
+      "question_type": "pure_lookup",
+      "raw_response": "188.9"
+    },
+    {
+      "record_id": "Single_C/2017/page_328.pdf-4",
+      "turn_index": 1,
+      "question": "what is the value in 2015?",
+      "gold_answer": 153.9,
+      "predicted_answer": 153.9,
+      "is_correct": true,
+      "question_type": "pure_lookup",
+      "raw_response": "153.9"
+    },
+    {
+      "record_id": "Single_C/2017/page_328.pdf-4",
+      "turn_index": 2,
+      "question": "what is the net change?",
+      "gold_answer": 35.0,
+      "predicted_answer": 35.0,
+      "is_correct": true,
+      "question_type": "difference",
+      "raw_response": "35.0"
+    },
+    {
+      "record_id": "Single_C/2017/page_328.pdf-4",
+      "turn_index": 3,
+      "question": "what was the 2015 number?",
+      "gold_answer": 153.9,
+      "predicted_answer": 153.9,
+      "is_correct": true,
+      "question_type": "pure_lookup",
+      "raw_response": "153.9"
+    },
+    {
+      "record_id": "Single_C/2017/page_328.pdf-4",
+      "turn_index": 4,
+      "question": "what is the net change over the 2015 value?",
+      "gold_answer": 0.22742,
+      "predicted_answer": 0.22699999999999998,
+      "is_correct": true,
+      "question_type": "percentage/ratio",
+      "raw_response": "22.7%"
+    },
+    {
+      "record_id": "Double_MSI/2006/page_61.pdf",
+      "turn_index": 0,
+      "question": "what was the long-term debt in 2011?",
+      "gold_answer": 1340.0,
+      "predicted_answer": 607.0,
+      "is_correct": false,
+      "question_type": "pure_lookup",
+      "raw_response": "607"
+    },
+    {
+      "record_id": "Double_MSI/2006/page_61.pdf",
+      "turn_index": 1,
+      "question": "and what was it in 2007?",
+      "gold_answer": 607.0,
+      "predicted_answer": 1340.0,
+      "is_correct": false,
+      "question_type": "pure_lookup",
+      "raw_response": "1340"
+    },
+    {
+      "record_id": "Double_MSI/2006/page_61.pdf",
+      "turn_index": 2,
+      "question": "by how much, then, did it vary over the years?",
+      "gold_answer": 733.0,
+      "predicted_answer": null,
+      "is_correct": false,
+      "question_type": "difference",
+      "raw_response": "Do you want the absolute change or the percentage change?"
+    },
+    {
+      "record_id": "Double_MSI/2006/page_61.pdf",
+      "turn_index": 3,
+      "question": "and what is this variation as a percentage of the 2007 amount?",
+      "gold_answer": 0.54701,
+      "predicted_answer": -0.547,
+      "is_correct": false,
+      "question_type": "percentage/ratio",
+      "raw_response": "-54.7%"
+    },
+    {
+      "record_id": "Double_MSI/2006/page_61.pdf",
+      "turn_index": 4,
+      "question": "and from four years before, in 2004, to 2011, what was the decline in the lease obligations?",
+      "gold_answer": 85.0,
+      "predicted_answer": null,
+      "is_correct": false,
+      "question_type": "difference",
+      "raw_response": "I'm sorry, I can only answer questions based on the given document."
+    },
+    {
+      "record_id": "Double_HIG/2011/page_188.pdf",
+      "turn_index": 0,
+      "question": "what was the change in estimated future net amortization expense of present value of future profits between 2013 and 2014?",
+      "gold_answer": -34.0,
+      "predicted_answer": -34.0,
+      "is_correct": true,
+      "question_type": "difference",
+      "raw_response": "-34"
+    },
+    {
+      "record_id": "Double_HIG/2011/page_188.pdf",
+      "turn_index": 1,
+      "question": "so what was the percentage change during this time?",
+      "gold_answer": -0.58621,
+      "predicted_answer": -0.586,
+      "is_correct": true,
+      "question_type": "percentage/ratio",
+      "raw_response": "-58.6%"
+    },
+    {
+      "record_id": "Double_HIG/2011/page_188.pdf",
+      "turn_index": 2,
+      "question": "what was the change in deferred policy acquisition costs and present value of future profits in 2010?",
+      "gold_answer": -829.0,
+      "predicted_answer": 2010.0,
+      "is_correct": false,
+      "question_type": "difference",
+      "raw_response": "Do you want the change in the DAC balance, or a specific line item within the table for 2010?"
+    },
+    {
+      "record_id": "Double_HIG/2011/page_188.pdf",
+      "turn_index": 3,
+      "question": "so what was the percentage change during this time?",
+      "gold_answer": -0.07758,
+      "predicted_answer": null,
+      "is_correct": false,
+      "question_type": "percentage/ratio",
+      "raw_response": "I'm sorry, I can only answer questions based on the given document."
+    },
+    {
+      "record_id": "Single_DRE/2002/page_40.pdf-2",
+      "turn_index": 0,
+      "question": "what was the cash dividend per share in the last quarter of 2002?",
+      "gold_answer": 0.455,
+      "predicted_answer": 455.0,
+      "is_correct": false,
+      "question_type": "pure_lookup",
+      "raw_response": "455"
+    },
+    {
+      "record_id": "Single_DRE/2002/page_40.pdf-2",
+      "turn_index": 1,
+      "question": "and what was it in the first quarter?",
+      "gold_answer": 0.45,
+      "predicted_answer": 450.0,
+      "is_correct": false,
+      "question_type": "pure_lookup",
+      "raw_response": "450"
+    },
+    {
+      "record_id": "Single_DRE/2002/page_40.pdf-2",
+      "turn_index": 2,
+      "question": "what was, then, the change in that cash dividend throughout 2002?",
+      "gold_answer": 0.005,
+      "predicted_answer": 5.0,
+      "is_correct": false,
+      "question_type": "difference",
+      "raw_response": "5"
+    },
+    {
+      "record_id": "Single_DRE/2002/page_40.pdf-2",
+      "turn_index": 3,
+      "question": "and how much does this change represent in relation in relation to that cash dividend in the first quarter?",
+      "gold_answer": 0.01111,
+      "predicted_answer": 0.011000000000000001,
+      "is_correct": true,
+      "question_type": "percentage/ratio",
+      "raw_response": "1.1%"
+    },
+    {
+      "record_id": "Single_DRE/2002/page_40.pdf-2",
+      "turn_index": 4,
+      "question": "how much is that in percentage?",
+      "gold_answer": 1.11111,
+      "predicted_answer": 0.011000000000000001,
+      "is_correct": true,
+      "question_type": "multi_op",
+      "raw_response": "1.1%"
+    },
+    {
+      "record_id": "Single_GS/2017/page_143.pdf-2",
+      "turn_index": 0,
+      "question": "what is the net change in the value of commodities from 2016 to 2017?",
+      "gold_answer": -26.0,
+      "predicted_answer": -26.0,
+      "is_correct": true,
+      "question_type": "difference",
+      "raw_response": "-26"
+    },
+    {
+      "record_id": "Single_GS/2017/page_143.pdf-2",
+      "turn_index": 1,
+      "question": "what is the percent change?",
+      "gold_answer": -0.35616,
+      "predicted_answer": -0.35600000000000004,
+      "is_correct": true,
+      "question_type": "percentage/ratio",
+      "raw_response": "-35.6%"
+    },
+    {
+      "record_id": "Double_PM/2017/page_99.pdf",
+      "turn_index": 0,
+      "question": "what was the total of net earnings attributable to pmi in 2017?",
+      "gold_answer": 6035.0,
+      "predicted_answer": 6035.0,
+      "is_correct": true,
+      "question_type": "pure_lookup",
+      "raw_response": "6035"
+    },
+    {
+      "record_id": "Double_PM/2017/page_99.pdf",
+      "turn_index": 1,
+      "question": "what was that in 2016?",
+      "gold_answer": 6967.0,
+      "predicted_answer": 6967.0,
+      "is_correct": true,
+      "question_type": "pure_lookup",
+      "raw_response": "6967"
+    },
+    {
+      "record_id": "Double_PM/2017/page_99.pdf",
+      "turn_index": 2,
+      "question": "what was, then, the increase over the year?",
+      "gold_answer": -932.0,
+      "predicted_answer": 932.0,
+      "is_correct": false,
+      "question_type": "difference",
+      "raw_response": "932"
+    },
+    {
+      "record_id": "Double_PM/2017/page_99.pdf",
+      "turn_index": 3,
+      "question": "and how much did this increase represent in relation to the 2016 total?",
+      "gold_answer": -0.13377,
+      "predicted_answer": 0.134,
+      "is_correct": false,
+      "question_type": "percentage/ratio",
+      "raw_response": "13.4%"
+    },
+    {
+      "record_id": "Double_PM/2017/page_99.pdf",
+      "turn_index": 4,
+      "question": "and concerning the net earnings for basic and diluted eps, what was their change over that period?",
+      "gold_answer": -927.0,
+      "predicted_answer": 927.0,
+      "is_correct": false,
+      "question_type": "difference",
+      "raw_response": "927"
+    },
+    {
+      "record_id": "Double_PM/2017/page_99.pdf",
+      "turn_index": 5,
+      "question": "what was the total of those earnings in 2016?",
+      "gold_answer": 6948.0,
+      "predicted_answer": 6948.0,
+      "is_correct": true,
+      "question_type": "pure_lookup",
+      "raw_response": "6948"
+    },
+    {
+      "record_id": "Double_PM/2017/page_99.pdf",
+      "turn_index": 6,
+      "question": "what was, then, that change as a portion of this 2016 total?",
+      "gold_answer": -0.13342,
+      "predicted_answer": 0.133,
+      "is_correct": false,
+      "question_type": "percentage/ratio",
+      "raw_response": "13.3%"
+    },
+    {
+      "record_id": "Single_ETFC/2014/page_26.pdf-1",
+      "turn_index": 0,
+      "question": "what is the price of e*trade financial corporation in 2014?",
+      "gold_answer": 137.81,
+      "predicted_answer": 137.81,
+      "is_correct": true,
+      "question_type": "pure_lookup",
+      "raw_response": "137.81"
+    },
+    {
+      "record_id": "Single_ETFC/2014/page_26.pdf-1",
+      "turn_index": 1,
+      "question": "what is that less 100?",
+      "gold_answer": 37.81,
+      "predicted_answer": 37.81,
+      "is_correct": true,
+      "question_type": "difference",
+      "raw_response": "37.81"
+    },
+    {
+      "record_id": "Single_ETFC/2014/page_26.pdf-1",
+      "turn_index": 2,
+      "question": "what is the change over 100?",
+      "gold_answer": 0.3781,
+      "predicted_answer": 0.37799999999999995,
+      "is_correct": true,
+      "question_type": "percentage/ratio",
+      "raw_response": "37.8%"
+    },
+    {
+      "record_id": "Double_ZBH/2003/page_58.pdf",
+      "turn_index": 0,
+      "question": "what was the total of inventories in 2003?",
+      "gold_answer": 527.7,
+      "predicted_answer": 527700000.0,
+      "is_correct": false,
+      "question_type": "pure_lookup",
+      "raw_response": "527700000"
+    },
+    {
+      "record_id": "Double_ZBH/2003/page_58.pdf",
+      "turn_index": 1,
+      "question": "and what was it in 2002?",
+      "gold_answer": 257.6,
+      "predicted_answer": 257600000.0,
+      "is_correct": false,
+      "question_type": "pure_lookup",
+      "raw_response": "257600000"
+    },
+    {
+      "record_id": "Double_ZBH/2003/page_58.pdf",
+      "turn_index": 2,
+      "question": "how much, then, did the 2003 amount represent in relation to this 2002 one?",
+      "gold_answer": 2.04852,
+      "predicted_answer": 2.049,
+      "is_correct": true,
+      "question_type": "division",
+      "raw_response": "204.9%"
+    },
+    {
+      "record_id": "Double_ZBH/2003/page_58.pdf",
+      "turn_index": 3,
+      "question": "and what is that excluding the portion equivalent to the 2002 amount?",
+      "gold_answer": 1.04852,
+      "predicted_answer": 1.0490000000000002,
+      "is_correct": true,
+      "question_type": "percentage/ratio",
+      "raw_response": "104.9%"
+    },
+    {
+      "record_id": "Double_ZBH/2003/page_58.pdf",
+      "turn_index": 4,
+      "question": "between those same two years, what was the change in the total of finished goods, in millions?",
+      "gold_answer": 177.6,
+      "predicted_answer": 177.6,
+      "is_correct": true,
+      "question_type": "difference",
+      "raw_response": "177.6"
+    },
+    {
+      "record_id": "Single_MRO/2007/page_134.pdf-1",
+      "turn_index": 0,
+      "question": "what was the weighted average exercise price per share in 2007?",
+      "gold_answer": 60.94,
+      "predicted_answer": 60.94,
+      "is_correct": true,
+      "question_type": "pure_lookup",
+      "raw_response": "60.94"
+    },
+    {
+      "record_id": "Single_MRO/2007/page_134.pdf-1",
+      "turn_index": 1,
+      "question": "and what was it in 2005?",
+      "gold_answer": 25.14,
+      "predicted_answer": 25.14,
+      "is_correct": true,
+      "question_type": "pure_lookup",
+      "raw_response": "25.14"
+    },
+    {
+      "record_id": "Single_MRO/2007/page_134.pdf-1",
+      "turn_index": 2,
+      "question": "what was, then, the change over the years?",
+      "gold_answer": 35.8,
+      "predicted_answer": null,
+      "is_correct": false,
+      "question_type": "difference",
+      "raw_response": "Which years?"
+    },
+    {
+      "record_id": "Single_MRO/2007/page_134.pdf-1",
+      "turn_index": 3,
+      "question": "what was the weighted average exercise price per share in 2005?",
+      "gold_answer": 25.14,
+      "predicted_answer": 25.14,
+      "is_correct": true,
+      "question_type": "pure_lookup",
+      "raw_response": "25.14"
+    },
+    {
+      "record_id": "Single_MRO/2007/page_134.pdf-1",
+      "turn_index": 4,
+      "question": "and how much does that change represent in relation to this 2005 weighted average exercise price?",
+      "gold_answer": 1.42403,
+      "predicted_answer": null,
+      "is_correct": false,
+      "question_type": "percentage/ratio",
+      "raw_response": "I'm sorry, I can only answer questions based on the given document."
+    },
+    {
+      "record_id": "Single_FBHS/2017/page_23.pdf-2",
+      "turn_index": 0,
+      "question": "what were cabinet sales in 2017?",
+      "gold_answer": 2467.1,
+      "predicted_answer": 2467.1,
+      "is_correct": true,
+      "question_type": "pure_lookup",
+      "raw_response": "2467.1"
+    },
+    {
+      "record_id": "Single_FBHS/2017/page_23.pdf-2",
+      "turn_index": 1,
+      "question": "what were they in 2016?",
+      "gold_answer": 2397.8,
+      "predicted_answer": 2397.8,
+      "is_correct": true,
+      "question_type": "pure_lookup",
+      "raw_response": "2397.8"
+    },
+    {
+      "record_id": "Single_FBHS/2017/page_23.pdf-2",
+      "turn_index": 2,
+      "question": "what is the net change?",
+      "gold_answer": 69.3,
+      "predicted_answer": 69.3,
+      "is_correct": true,
+      "question_type": "difference",
+      "raw_response": "69.3"
+    },
+    {
+      "record_id": "Single_FBHS/2017/page_23.pdf-2",
+      "turn_index": 3,
+      "question": "what was the 2016 value?",
+      "gold_answer": 2397.8,
+      "predicted_answer": 2397.8,
+      "is_correct": true,
+      "question_type": "pure_lookup",
+      "raw_response": "2397.8"
+    },
+    {
+      "record_id": "Single_FBHS/2017/page_23.pdf-2",
+      "turn_index": 4,
+      "question": "what is the net change over the 2016 value?",
+      "gold_answer": 0.0289,
+      "predicted_answer": 0.028999999999999998,
+      "is_correct": true,
+      "question_type": "percentage/ratio",
+      "raw_response": "2.9%"
+    },
+    {
+      "record_id": "Single_SNPS/2006/page_69.pdf-2",
+      "turn_index": 0,
+      "question": "what was the value of goodwill , representing the excess of the purchase price over the fair value of the net tangible and identifiable intangible assets acquired in the merger by 1000?",
+      "gold_answer": 3400.0,
+      "predicted_answer": 3400.0,
+      "is_correct": true,
+      "question_type": "multiplication",
+      "raw_response": "3400"
+    },
+    {
+      "record_id": "Single_SNPS/2006/page_69.pdf-2",
+      "turn_index": 1,
+      "question": "what was the total purchase price?",
+      "gold_answer": 15704.0,
+      "predicted_answer": 15704.0,
+      "is_correct": true,
+      "question_type": "pure_lookup",
+      "raw_response": "15704"
+    },
+    {
+      "record_id": "Single_SNPS/2006/page_69.pdf-2",
+      "turn_index": 2,
+      "question": "what is the ratio of the goodwill to the purchase price?",
+      "gold_answer": 0.21651,
+      "predicted_answer": 0.217,
+      "is_correct": true,
+      "question_type": "multi_op",
+      "raw_response": "21.7%"
+    },
+    {
+      "record_id": "Single_LMT/2015/page_56.pdf-3",
+      "turn_index": 0,
+      "question": "what was the average backlog in 2015?",
+      "gold_answer": 17400.0,
+      "predicted_answer": 17400.0,
+      "is_correct": true,
+      "question_type": "pure_lookup",
+      "raw_response": "17400"
+    },
+    {
+      "record_id": "Single_LMT/2015/page_56.pdf-3",
+      "turn_index": 1,
+      "question": "what was it in 2014?",
+      "gold_answer": 20300.0,
+      "predicted_answer": 20300.0,
+      "is_correct": true,
+      "question_type": "pure_lookup",
+      "raw_response": "20300"
+    },
+    {
+      "record_id": "Single_LMT/2015/page_56.pdf-3",
+      "turn_index": 2,
+      "question": "what is the sum of those years?",
+      "gold_answer": 37700.0,
+      "predicted_answer": 37700.0,
+      "is_correct": true,
+      "question_type": "addition",
+      "raw_response": "37700"
+    },
+    {
+      "record_id": "Single_LMT/2015/page_56.pdf-3",
+      "turn_index": 3,
+      "question": "what was the average backlog in 2013?",
+      "gold_answer": 21400.0,
+      "predicted_answer": 21400.0,
+      "is_correct": true,
+      "question_type": "pure_lookup",
+      "raw_response": "21400"
+    },
+    {
+      "record_id": "Single_LMT/2015/page_56.pdf-3",
+      "turn_index": 4,
+      "question": "what is the total sum for all 3 years?",
+      "gold_answer": 59100.0,
+      "predicted_answer": 59100.0,
+      "is_correct": true,
+      "question_type": "addition",
+      "raw_response": "59100"
+    },
+    {
+      "record_id": "Single_LMT/2015/page_56.pdf-3",
+      "turn_index": 5,
+      "question": "what is the average per year?",
+      "gold_answer": 19700.0,
+      "predicted_answer": 19700.0,
+      "is_correct": true,
+      "question_type": "multi_op",
+      "raw_response": "19700"
+    },
+    {
+      "record_id": "Single_APD/2016/page_96.pdf-2",
+      "turn_index": 0,
+      "question": "what was the total of short-term borrowings in 2016?",
+      "gold_answer": 935.8,
+      "predicted_answer": 935.8,
+      "is_correct": true,
+      "question_type": "pure_lookup",
+      "raw_response": "935.8"
+    },
+    {
+      "record_id": "Single_APD/2016/page_96.pdf-2",
+      "turn_index": 1,
+      "question": "and what was the current portion of long-term debt in that year?",
+      "gold_answer": 371.3,
+      "predicted_answer": 371.3,
+      "is_correct": true,
+      "question_type": "pure_lookup",
+      "raw_response": "371.3"
+    },
+    {
+      "record_id": "Single_APD/2016/page_96.pdf-2",
+      "turn_index": 2,
+      "question": "what was, then, the combined total of both short-term borrowings and current portion of long-term debt in 2016?",
+      "gold_answer": 1307.1,
+      "predicted_answer": 1307.1,
+      "is_correct": true,
+      "question_type": "addition",
+      "raw_response": "1307.1"
+    },
+    {
+      "record_id": "Single_APD/2016/page_96.pdf-2",
+      "turn_index": 3,
+      "question": "what was the total debt in that year?",
+      "gold_answer": 6225.2,
+      "predicted_answer": 6225.2,
+      "is_correct": true,
+      "question_type": "pure_lookup",
+      "raw_response": "6225.2"
+    },
+    {
+      "record_id": "Single_APD/2016/page_96.pdf-2",
+      "turn_index": 4,
+      "question": "how much, then, does that combined total represent in relation to this total debt, in percentage?",
+      "gold_answer": 0.20997,
+      "predicted_answer": 0.21,
+      "is_correct": true,
+      "question_type": "multi_op",
+      "raw_response": "21.0%"
+    },
+    {
+      "record_id": "Single_LMT/2017/page_80.pdf-1",
+      "turn_index": 0,
+      "question": "what is the sum of the weighted average common shares outstanding for diluted computations in 2017 and 2016?",
+      "gold_answer": 593.7,
+      "predicted_answer": 593.7,
+      "is_correct": true,
+      "question_type": "addition",
+      "raw_response": "593.7"
+    },
+    {
+      "record_id": "Single_LMT/2017/page_80.pdf-1",
+      "turn_index": 1,
+      "question": "what is the number of shares in 2015?",
+      "gold_answer": 314.7,
+      "predicted_answer": 314.7,
+      "is_correct": true,
+      "question_type": "pure_lookup",
+      "raw_response": "314.7"
+    },
+    {
+      "record_id": "Single_LMT/2017/page_80.pdf-1",
+      "turn_index": 2,
+      "question": "what is the sum including all 3 years?",
+      "gold_answer": 908.4,
+      "predicted_answer": 908.4,
+      "is_correct": true,
+      "question_type": "addition",
+      "raw_response": "908.4"
+    },
+    {
+      "record_id": "Single_LMT/2017/page_80.pdf-1",
+      "turn_index": 3,
+      "question": "what is that sum divided by 3?",
+      "gold_answer": 302.8,
+      "predicted_answer": 302.8,
+      "is_correct": true,
+      "question_type": "multi_op",
+      "raw_response": "302.8"
+    },
+    {
+      "record_id": "Single_LMT/2006/page_90.pdf-2",
+      "turn_index": 0,
+      "question": "what is the rental expense under operating leases in 2005?",
+      "gold_answer": 324.0,
+      "predicted_answer": 324000000.0,
+      "is_correct": false,
+      "question_type": "pure_lookup",
+      "raw_response": "324000000"
+    },
+    {
+      "record_id": "Single_LMT/2006/page_90.pdf-2",
+      "turn_index": 1,
+      "question": "what about in 2004?",
+      "gold_answer": 318.0,
+      "predicted_answer": 318000000.0,
+      "is_correct": false,
+      "question_type": "pure_lookup",
+      "raw_response": "318000000"
+    },
+    {
+      "record_id": "Single_LMT/2006/page_90.pdf-2",
+      "turn_index": 2,
+      "question": "what is the net change?",
+      "gold_answer": 6.0,
+      "predicted_answer": null,
+      "is_correct": false,
+      "question_type": "difference",
+      "raw_response": "Do you want the absolute change or the percentage change?"
+    },
+    {
+      "record_id": "Single_LMT/2006/page_90.pdf-2",
+      "turn_index": 3,
+      "question": "what is the rental expense under operating leases in 2004?",
+      "gold_answer": 318.0,
+      "predicted_answer": 318000000.0,
+      "is_correct": false,
+      "question_type": "pure_lookup",
+      "raw_response": "318000000"
+    },
+    {
+      "record_id": "Single_LMT/2006/page_90.pdf-2",
+      "turn_index": 4,
+      "question": "what percentage change does this represent?",
+      "gold_answer": 0.01887,
+      "predicted_answer": -0.019,
+      "is_correct": false,
+      "question_type": "percentage/ratio",
+      "raw_response": "-1.9%"
+    },
+    {
+      "record_id": "Single_CB/2010/page_88.pdf-2",
+      "turn_index": 0,
+      "question": "what were, in millions, the total catastrophe losses in the years of 2009 and 2010, combined?",
+      "gold_answer": 503.0,
+      "predicted_answer": 503.0,
+      "is_correct": true,
+      "question_type": "addition",
+      "raw_response": "503"
+    },
+    {
+      "record_id": "Single_CB/2010/page_88.pdf-2",
+      "turn_index": 1,
+      "question": "and what were those catastrophe losses in 2008, also in millions?",
+      "gold_answer": 567.0,
+      "predicted_answer": 567.0,
+      "is_correct": true,
+      "question_type": "pure_lookup",
+      "raw_response": "567"
+    },
+    {
+      "record_id": "Single_CB/2010/page_88.pdf-2",
+      "turn_index": 2,
+      "question": "including, then, 2008, what then becomes that total of losses?",
+      "gold_answer": 1070.0,
+      "predicted_answer": 1070.0,
+      "is_correct": true,
+      "question_type": "addition",
+      "raw_response": "1070"
+    },
+    {
+      "record_id": "Single_CB/2010/page_88.pdf-2",
+      "turn_index": 3,
+      "question": "and what is the average of catastrophe losses between the three years, in millions?",
+      "gold_answer": 356.66667,
+      "predicted_answer": 356.7,
+      "is_correct": true,
+      "question_type": "multi_op",
+      "raw_response": "356.7"
+    },
+    {
+      "record_id": "Single_ETR/2015/page_131.pdf-3",
+      "turn_index": 0,
+      "question": "what was the amount of long-term debt maturities in 2018?",
+      "gold_answer": 822690.0,
+      "predicted_answer": 822690.0,
+      "is_correct": true,
+      "question_type": "pure_lookup",
+      "raw_response": "822690"
+    },
+    {
+      "record_id": "Single_ETR/2015/page_131.pdf-3",
+      "turn_index": 1,
+      "question": "and in 2019?",
+      "gold_answer": 768588.0,
+      "predicted_answer": 768588.0,
+      "is_correct": true,
+      "question_type": "pure_lookup",
+      "raw_response": "768588"
+    },
+    {
+      "record_id": "Single_ETR/2015/page_131.pdf-3",
+      "turn_index": 2,
+      "question": "so what was the difference between these two years?",
+      "gold_answer": 54102.0,
+      "predicted_answer": -54102.0,
+      "is_correct": false,
+      "question_type": "difference",
+      "raw_response": "-54102"
+    },
+    {
+      "record_id": "Single_ETR/2015/page_131.pdf-3",
+      "turn_index": 3,
+      "question": "and the value for 2019 specifically?",
+      "gold_answer": 768588.0,
+      "predicted_answer": 768588.0,
+      "is_correct": true,
+      "question_type": "pure_lookup",
+      "raw_response": "768588"
+    },
+    {
+      "record_id": "Single_ETR/2015/page_131.pdf-3",
+      "turn_index": 4,
+      "question": "and the percentage change during this time?",
+      "gold_answer": 0.07039,
+      "predicted_answer": -0.066,
+      "is_correct": false,
+      "question_type": "percentage/ratio",
+      "raw_response": "-6.6%"
+    },
+    {
+      "record_id": "Single_ETR/2003/page_84.pdf-2",
+      "turn_index": 0,
+      "question": "what is the sum of long-term debt due in 2004 and 2005?",
+      "gold_answer": 965635.0,
+      "predicted_answer": 965635.0,
+      "is_correct": true,
+      "question_type": "addition",
+      "raw_response": "965635"
+    },
+    {
+      "record_id": "Single_ETR/2003/page_84.pdf-2",
+      "turn_index": 1,
+      "question": "what is the value for 2006?",
+      "gold_answer": 75896.0,
+      "predicted_answer": 75896.0,
+      "is_correct": true,
+      "question_type": "pure_lookup",
+      "raw_response": "75896"
+    },
+    {
+      "record_id": "Single_ETR/2003/page_84.pdf-2",
+      "turn_index": 2,
+      "question": "what is the total sum including all 3 years?",
+      "gold_answer": 1041531.0,
+      "predicted_answer": 1041531.0,
+      "is_correct": true,
+      "question_type": "addition",
+      "raw_response": "1041531"
+    },
+    {
+      "record_id": "Single_ETR/2003/page_84.pdf-2",
+      "turn_index": 3,
+      "question": "what is that divided by 1000?",
+      "gold_answer": 1041.531,
+      "predicted_answer": 1041.531,
+      "is_correct": true,
+      "question_type": "multi_op",
+      "raw_response": "1041.531"
+    }
+  ]
+}

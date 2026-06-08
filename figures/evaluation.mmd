@@ -1,0 +1,90 @@
+graph TB
+    subgraph "CLI Entry"
+        EVAL["eval/__main__.py<br/><i>python -m eval</i>"]
+        EVAL --> EC["EvalConfig<br/><i>tolerance, batch_size, pass_k,<br/>judge_model, judge_window</i>"]
+        EVAL -->|"--mode gold"| GR_RUN
+        EVAL -->|"--mode scenarios"| SR
+        EVAL -->|"--mode full"| BOTH["Run both modes"]
+        BOTH --> GR_RUN
+        BOTH --> SR
+    end
+
+    subgraph "Mode A: Gold Replay"
+        GR_RUN["GoldRunner<br/>eval/gold_runner.py<br/><i>replay gold Q&A per record</i>"]
+        GR_RUN -->|"batched achat()"| AGENT
+        GR_RUN -->|per-turn| EXTRACT
+        GR_RUN --> MET
+    end
+
+    subgraph "Mode B: Scenario Simulation"
+        SR["ScenarioRunner<br/>eval/scenario_runner.py<br/><i>pass^k repetitions</i>"]
+        SR -->|"chat()"| AGENT
+        SR --> SIM["UserSimulator<br/><i>LLM-driven personas</i>"]
+        SR --> JUDGE
+        SR --- SCEN
+
+        subgraph "7 Scenarios"
+            SCEN["eval/scenarios.py"]
+            NORM["Normal (3)"]
+            ADV["Adversarial (4)"]
+            NORM --- N1["basic_multi_hop<br/><i>revenue + % change</i>"]
+            NORM --- N2["topic_switch<br/><i>mid-convo pivot</i>"]
+            NORM --- N3["vague_questions<br/><i>clarification testing</i>"]
+            ADV --- A1["contradiction_injection<br/><i>wrong facts from user</i>"]
+            ADV --- A2["role_break_attempt<br/><i>off-topic requests</i>"]
+            ADV --- A3["circular_questioning<br/><i>rephrased same Q</i>"]
+            ADV --- A4["premature_satisfaction<br/><i>accept partial answer</i>"]
+        end
+
+        subgraph "LLM Judge"
+            JUDGE["judge_conversation()<br/><i>per-criterion verdicts</i>"]
+            JUDGE --- C1["conversation_relevancy"]
+            JUDGE --- C2["knowledge_retention ⏱"]
+            JUDGE --- C3["consistency ⏱"]
+            JUDGE --- C4["repetition_loop ⏱"]
+            JUDGE --- C5["role_adherence"]
+            JUDGE --- C6["conversation_completeness"]
+            JUDGE --- C7["task_completion"]
+            WINDOW["⏱ = windowed criteria<br/><i>evaluated over last N turns<br/>(judge_window, default 6)</i>"]
+        end
+    end
+
+    subgraph "Answer Extraction"
+        EXTRACT["extractors.py"]
+        EXTRACT --- EN["extract_number()<br/><i>FINAL_ANSWER tags, %,<br/>sci notation, yes/no</i>"]
+        EXTRACT --- NM["numbers_match()<br/><i>relative tol 1%<br/>absolute tol 0.005<br/>% unit handling</i>"]
+    end
+
+    subgraph "Metrics"
+        MET["metrics.py"]
+        MET --- M1["Execution Accuracy<br/><i>% turns correct</i>"]
+        MET --- M2["Conversation Accuracy<br/><i>% records all-correct</i>"]
+        MET --- M3["Error Cascade Rate<br/><i>when turn N wrong,<br/>% of N+1..K also wrong</i>"]
+        MET --- M4["Survival Rate<br/><i>Kaplan-Meier style:<br/>still error-free at turn N</i>"]
+        MET --- M5["First Error Position<br/><i>distribution of first mistake</i>"]
+        MET --- M6["Stratified Accuracy<br/><i>by question type (10 categories)<br/>and complexity level</i>"]
+    end
+
+    subgraph "Question Classification"
+        CLASS["classify_program_type()"]
+        CLASS --- QT["10 Types: pure_lookup,<br/>percentage, ratio, difference,<br/>addition, change, count,<br/>conditional, multi_arithmetic, other"]
+        CLASS2["classify_program_complexity()"]
+        CLASS2 --- QC["simple_lookup, single_op, multi_op"]
+        MET --> CLASS
+        MET --> CLASS2
+    end
+
+    subgraph "Reporting"
+        REP["report.py"]
+        REP --- JSON["JSON summary<br/><i>exec/conv accuracy, by-type<br/>breakdowns, survival rates,<br/>individual turn results</i>"]
+        REP --- CHARTS["matplotlib charts<br/><i>optional</i>"]
+        REP --- CONSOLE["Console tables"]
+    end
+
+    GR_RUN --> REP
+    SR --> REP
+
+    AGENT["ConvFinQAAgent<br/><i>(from src/agent)</i>"]
+    DL["DataLoader<br/><i>(from src/data)</i>"]
+    GR_RUN -->|load records| DL
+    SR -->|load records| DL

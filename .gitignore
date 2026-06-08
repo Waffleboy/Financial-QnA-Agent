@@ -1,0 +1,31 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+
+# Virtual environments
+.env
+.venv
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# macOS
+.DS_Store
+
+.*cache
+.files
+.chainlit/
+
+# Coverage
+.coverage
+htmlcov/
+
+# Eval output
+eval_results/
+
+# Personal / publishing notes (not for public repo)
+LINKEDIN_POST.md
+
+docs/

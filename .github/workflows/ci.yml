@@ -1,0 +1,100 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install uv
+        uses: astral-sh/setup-uv@v4
+
+      - name: Set up Python
+        run: uv python install 3.12
+
+      - name: Install dependencies
+        run: uv sync
+
+      - name: Ruff check
+        run: uv run ruff check src/ eval/ tests/
+
+      - name: Ruff format check
+        run: uv run ruff format --check src/ eval/ tests/
+
+  type-check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install uv
+        uses: astral-sh/setup-uv@v4
+
+      - name: Set up Python
+        run: uv python install 3.12
+
+      - name: Install dependencies
+        run: uv sync
+
+      - name: Mypy
+        run: uv run mypy
+
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install uv
+        uses: astral-sh/setup-uv@v4
+
+      - name: Set up Python
+        run: uv python install 3.12
+
+      - name: Install dependencies
+        run: uv sync
+
+      - name: Pytest with coverage
+        run: uv run pytest tests/ -v --cov --cov-report=json:coverage.json
+
+      - name: Extract coverage percentage
+        id: coverage
+        run: |
+          COVERAGE=$(python -c "import json; print(round(json.load(open('coverage.json'))['totals']['percent_covered']))")
+          echo "percentage=$COVERAGE" >> "$GITHUB_OUTPUT"
+          if [ "$COVERAGE" -ge 90 ]; then echo "color=brightgreen" >> "$GITHUB_OUTPUT";
+          elif [ "$COVERAGE" -ge 75 ]; then echo "color=green" >> "$GITHUB_OUTPUT";
+          elif [ "$COVERAGE" -ge 60 ]; then echo "color=yellowgreen" >> "$GITHUB_OUTPUT";
+          elif [ "$COVERAGE" -ge 40 ]; then echo "color=orange" >> "$GITHUB_OUTPUT";
+          else echo "color=red" >> "$GITHUB_OUTPUT"; fi
+
+      - name: Update coverage badge
+        if: github.ref == 'refs/heads/main'
+        env:
+          GIST_TOKEN: ${{ secrets.GIST_TOKEN }}
+          GIST_ID: ${{ secrets.GIST_ID }}
+          COV_PCT: ${{ steps.coverage.outputs.percentage }}
+          COV_COLOR: ${{ steps.coverage.outputs.color }}
+        run: |
+          python3 - <<'PY'
+          import json, os, urllib.request, urllib.error
+          gist_id = os.environ["GIST_ID"]
+          token = os.environ["GIST_TOKEN"]
+          print(f"Gist ID length: {len(gist_id)}, Token length: {len(token)}")
+          badge = json.dumps({"schemaVersion": 1, "label": "coverage", "message": f"{os.environ['COV_PCT']}%", "color": os.environ["COV_COLOR"]})
+          payload = json.dumps({"files": {"coverage_badge.json": {"content": badge}}}).encode()
+          req = urllib.request.Request(
+              f"https://api.github.com/gists/{gist_id}",
+              data=payload, method="PATCH",
+              headers={"Authorization": f"token {token}", "Accept": "application/vnd.github+json"})
+          try:
+              urllib.request.urlopen(req)
+              print("Badge updated successfully")
+          except urllib.error.HTTPError as e:
+              print(f"HTTP {e.code}: {e.read().decode()}")
+              raise
+          PY
