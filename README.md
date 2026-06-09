@@ -1,8 +1,7 @@
 # Financial QnA Agent
 
-<!-- TODO: replace OWNER/REPO and the gist URL below once the public repo is created -->
-![CI](https://github.com/OWNER/REPO/actions/workflows/ci.yml/badge.svg)
-![Coverage](https://img.shields.io/endpoint?url=https://gist.githubusercontent.com/OWNER/GIST_ID/raw/coverage_badge.json)
+![CI](https://github.com/Waffleboy/Financial-QnA-Agent/actions/workflows/ci.yml/badge.svg)
+![Coverage](https://img.shields.io/endpoint?url=https://gist.githubusercontent.com/Waffleboy/7d139be0bad6f08b5800693df31a14b2/raw/coverage_badge.json)
 
 A conversational agent that answers multi-turn numerical questions over real financial documents (earnings reports, 10-Ks) from the [ConvFinQA](https://github.com/czyssrs/ConvFinQA) benchmark. Built with [Pydantic AI](https://ai.pydantic.dev/) and served through a [Chainlit](https://chainlit.io/) chat UI.
 
