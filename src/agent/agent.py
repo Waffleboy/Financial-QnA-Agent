@@ -290,7 +290,7 @@ class ConvFinQAAgent:
 
         # also store the tokens as you stream because we may want to do something with it after
         # TODO: Ideally we would run it per each token generated or per n tokens generated thats how openai etc does it
-        # but this is just a demo so...
+        # but thats for the future...
         collected: list[str] = []
         try:
             async with agent.iter(

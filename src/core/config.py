@@ -120,7 +120,7 @@ def get_model(model_override: str | None = None) -> Model | KnownModelName:
         effective_model.split(":", 1)[-1] if ":" in effective_model else effective_model
     )
 
-    # Azure OpenAI - i did this because i was testing with Azure
+    # for Azure OpenAI if you use it, else pydantic handles by default
     if settings.azure_endpoint:
         if not settings.api_key:
             raise ValueError(
